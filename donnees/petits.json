@@ -1,6 +1,26 @@
 [
- { "cle": "jardin", "titre": "Petits travaux de jardinage", "texte": "Haies, pelouse, allées : le jardin reste net." },
- { "cle": "nettoyage", "titre": "Nettoyage de bâtiments", "texte": "Nettoyage courant des parties communes et des locaux." },
- { "cle": "outils", "titre": "Homme toutes mains", "texte": "Une étagère à poser, une porte qui frotte, un petit dépannage." },
- { "cle": "ferraille", "titre": "Ferraille et palettes", "texte": "Récupération de la ferraille et des palettes en bois." }
+ {
+  "cle": "jardin",
+  "image": "grok/entretien-ouverture",
+  "titre": "Petits travaux de jardinage",
+  "texte": "Haies, pelouse, allées : le jardin reste net."
+ },
+ {
+  "cle": "nettoyage",
+  "image": "grok/entretien-nettoyage",
+  "titre": "Nettoyage de bâtiments",
+  "texte": "Nettoyage courant des parties communes et des locaux."
+ },
+ {
+  "cle": "outils",
+  "image": "grok/entretien-bricolage",
+  "titre": "Homme toutes mains",
+  "texte": "Une étagère à poser, une porte qui frotte, un petit dépannage."
+ },
+ {
+  "cle": "ferraille",
+  "image": "grok/entretien-debarras",
+  "titre": "Ferraille et palettes",
+  "texte": "Récupération de la ferraille et des palettes en bois."
+ }
 ]

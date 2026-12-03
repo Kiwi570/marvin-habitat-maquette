@@ -68,5 +68,5 @@ export default (c) => html`
   </div>
 </section>
 
-${appel(c, { sujet: 'entretien' })}
+${appel(c, { sujet: 'entretien', page: 'entretien' })}
 `;

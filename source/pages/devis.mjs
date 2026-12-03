@@ -60,9 +60,7 @@ export default (c) => html`
               <option value="">${c.t('devis.form.d0')}</option><option value="vite">${c.t('devis.form.d1')}</option><option value="trimestre">${c.t('devis.form.d2')}</option><option value="plus-tard">${c.t('devis.form.d3')}</option>
             </select>
           </div>
-        </fieldset>
-        <fieldset class="fpe__etape" data-etape="${c.s('devis.form.e3')}">
-          <legend class="fpe__legende"><h2 class="fpe__titre">${c.t('devis.form.q3')}</h2></legend>
+
           <div class="fpe__champ">
             <label for="f-message">${c.t('devis.form.message')} <i aria-hidden="true">*</i></label>
             <textarea id="f-message" name="message" rows="5" minlength="10" required aria-describedby="f-message-aide"></textarea>

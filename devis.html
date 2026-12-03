@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4F3EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -138,8 +138,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
               <span class="fpe__carte-titre">Entretien, petits travaux</span><span class="fpe__carte-texte">Jardin, nettoyage, ferraille.</span></label>
           </div>
         </fieldset>
-        <fieldset class="fpe__etape" data-etape="Le logement">
-          <legend class="fpe__legende"><h2 class="fpe__titre">Où et pour quand ?</h2></legend>
+        <fieldset class="fpe__etape" data-etape="Le chantier">
+          <legend class="fpe__legende"><h2 class="fpe__titre">Où, quand et quoi ?</h2></legend>
           <div class="fpe__champ">
             <label for="f-commune">Commune <i aria-hidden="true">*</i></label>
             <input id="f-commune" name="commune" autocomplete="address-level2" required minlength="2" aria-describedby="f-commune-aide">
@@ -159,9 +159,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
               <option value="">Pas d&#39;échéance particulière</option><option value="vite">Dès que possible</option><option value="trimestre">Dans les trois mois</option><option value="plus-tard">Plus tard</option>
             </select>
           </div>
-        </fieldset>
-        <fieldset class="fpe__etape" data-etape="Description">
-          <legend class="fpe__legende"><h2 class="fpe__titre">Décrivez la situation</h2></legend>
           <div class="fpe__champ">
             <label for="f-message">Votre message <i aria-hidden="true">*</i></label>
             <textarea id="f-message" name="message" rows="5" minlength="10" required aria-describedby="f-message-aide"></textarea>
@@ -182,7 +179,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
             <div class="fpe__champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9 +().\-]{8,20}"></div>
           </div>
           <label class="fpe__case"><input type="checkbox" name="accord" value="oui" required data-libelle="Accord" data-hors-recap><span class="fpe__choix-texte">J&#39;accepte que ces informations servent uniquement à répondre à ma demande. <i aria-hidden="true">*</i></span></label>
-          <p class="mention-donnees">Vos données servent uniquement à traiter votre demande. Politique de confidentialité : à compléter.</p>
+          <p class="mention-donnees">Vos données servent uniquement à traiter votre demande.</p>
           <p class="fpe__aide">Les champs marqués d&#39;un astérisque sont obligatoires.</p>
         </fieldset>
         <fieldset class="fpe__etape" data-etape="Récapitulatif" data-recap>

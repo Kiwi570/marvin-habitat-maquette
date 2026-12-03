@@ -1,27 +1,9 @@
 /* Façades et peinture : grand titre puis bandeau panoramique révélé d'un coup de rouleau, prestations en
-   rangées alternées, nuancier sur une façade dessinée, FAQ, appel. */
+   rangées alternées, nuancier sur la vraie photo de façade, FAQ, appel. */
 import { html } from '../../outils/gabarit.mjs';
-import { appel, faq, im } from '../gabarits/blocs.mjs';
+import { appel, faq, im, nuancierPhoto } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'facades', fichier: 'facades', imagePartage: 'grok/facades-ouverture-1280.webp' };
-
-const facadeDessinee = (c) => html`<svg class="nuancier-svg" viewBox="0 0 520 420" role="img" aria-label="${c.s('facades.nuancier.dessin')}">
-  <path class="nf-toit" d="M30 150 L260 40 L490 150 Z" fill="#2C3943"/>
-  <path d="M30 150 L260 40 L490 150" fill="none" stroke="#F26B30" stroke-width="5" stroke-linejoin="round"/>
-  <rect class="nf-cheminee" x="370" y="62" width="34" height="58" fill="#3C4852"/>
-  <rect class="nf-mur" x="50" y="150" width="420" height="250" fill="var(--nf-mur, #F1EEE6)"/>
-  <rect x="50" y="396" width="420" height="10" fill="#B9BFC2"/>
-  <g class="nf-volets" fill="var(--nf-volet, #3C4852)">
-    <rect x="86" y="190" width="26" height="80"/><rect x="168" y="190" width="26" height="80"/>
-    <rect x="326" y="190" width="26" height="80"/><rect x="408" y="190" width="26" height="80"/>
-  </g>
-  <g fill="#E9EEF0" stroke="#7E8A92" stroke-width="2">
-    <rect x="112" y="190" width="56" height="80"/><rect x="352" y="190" width="56" height="80"/>
-  </g>
-  <rect x="226" y="290" width="68" height="110" fill="var(--nf-volet, #3C4852)"/>
-  <rect x="238" y="186" width="44" height="64" fill="#E9EEF0" stroke="#7E8A92" stroke-width="2"/>
-  <path d="M30 150 H490" stroke="#9AA6AE" stroke-width="8" stroke-linecap="round"/>
-</svg>`;
 
 export default (c) => html`
 <section class="ouv ouv--bandeau" id="debut">
@@ -35,7 +17,7 @@ export default (c) => html`
   </div>
   <div class="bandeau-cadre" data-effet="rouleau-bandeau">
     ${im(c, 'grok/facades-ouverture', { classe: 'bandeau-media', priorite: true, sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
-    <svg class="rouleau rouleau--bandeau" viewBox="0 0 90 220" aria-hidden="true" data-audit-ignorer><rect x="8" y="4" width="74" height="34" rx="17" fill="#F4F3EF" stroke="#1F2830" stroke-width="3"/><path d="M45 38 V70 H64 V210" fill="none" stroke="#1F2830" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="56" y="150" width="16" height="66" rx="6" fill="#F26B30"/></svg>
+    <svg class="rouleau rouleau--bandeau" viewBox="0 0 100 260" aria-hidden="true" data-audit-ignorer><rect x="28" y="6" width="44" height="150" rx="22" fill="#F4F3EF" stroke="#1F2830" stroke-width="4"/><path d="M36 30v102M50 22v118M64 30v102" stroke="#C9D0D4" stroke-width="3" stroke-linecap="round"/><path d="M50 156v22h28v58" fill="none" stroke="#1F2830" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="68" y="196" width="20" height="62" rx="8" fill="#F26B30"/></svg>
   </div>
 </section>
 
@@ -61,22 +43,13 @@ export default (c) => html`
       <p class="surtitre" data-anime>${c.t('facades.nuancier.surtitre')}</p>
       <h2 data-anime="lignes">${c.t('facades.nuancier.titre')}</h2>
       <p data-anime>${c.t('facades.nuancier.texte')}</p>
-      <fieldset class="teintes" data-teintes="mur">
-        <legend>${c.t('facades.nuancier.murs')}</legend>
-        ${c.donnees.facades.murs.map((m, i) => html`<button type="button" class="teinte" style="--t:${m.c}" data-teinte="${m.c}" aria-pressed="${i === 0 ? 'true' : 'false'}"><span class="teinte-pastille" aria-hidden="true"></span>${m.nom}</button>`)}
-      </fieldset>
-      <fieldset class="teintes" data-teintes="volet">
-        <legend>${c.t('facades.nuancier.volets')}</legend>
-        ${c.donnees.facades.volets.map((m, i) => html`<button type="button" class="teinte" style="--t:${m.c}" data-teinte="${m.c}" aria-pressed="${i === 0 ? 'true' : 'false'}"><span class="teinte-pastille" aria-hidden="true"></span>${m.nom}</button>`)}
-      </fieldset>
-      <p class="note">${c.t('facades.nuancier.note')}</p>
-      <p>${c.lien('devis', { params: 'sujet=facade', classe: 'bouton', texte: c.t('facades.nuancier.action') })}</p>
+      <p data-anime>${c.lien('devis', { params: 'sujet=facade', classe: 'bouton', texte: c.t('facades.nuancier.action') })}</p>
     </div>
-    <div class="nuancier-dessin" data-effet="nuancier" data-fx="trace">${facadeDessinee(c)}</div>
+    ${nuancierPhoto(c, { id: 'nuancier-facade' })}
   </div>
 </section>
 
-${faq(c, { titre: c.t('facades.faq.titre'), liste: c.donnees.facades.faq, image: 'grok/accueil-facade', alt: '' })}
+${faq(c, { titre: c.t('facades.faq.titre'), liste: c.donnees.facades.faq, image: 'grok/metier-facades', alt: '' })}
 
-${appel(c, { sujet: 'facade' })}
+${appel(c, { sujet: 'facade', page: 'facades' })}
 `;

@@ -2,14 +2,37 @@
   "nom": "Marvin Habitat",
   "adresse": "https://marvin-habitat-maquette.vercel.app",
   "siteActuel": "marvin-habitat.invalid",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "toiture", "facades", "entretien", "devis"],
-  "actionEntete": { "page": "devis" },
-  "couleurs": { "fond": "#F4F3EF", "texte": "#1F2830", "voile": "#1F2830", "theme": "#F4F3EF", "ouverture": "#1F2830", "menu": "#F4F3EF" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "toiture",
+    "facades",
+    "entretien",
+    "devis"
+  ],
+  "actionEntete": {
+    "page": "devis"
+  },
+  "couleurs": {
+    "fond": "#F4F3EF",
+    "texte": "#1F2830",
+    "voile": "#1F2830",
+    "theme": "#F4F3EF",
+    "ouverture": "#1F2830",
+    "menu": "#F4F3EF"
+  },
   "formeVoile": "glisse",
-  "contact": { "ville": "Rennes (35)", "siren": "849 217 872", "rcs": "RCS Rennes" },
-  "polices": ["/assets/polices/archivo.woff2"],
+  "contact": {
+    "ville": "Rennes (35)",
+    "siren": "849 217 872",
+    "rcs": "RCS Rennes"
+  },
+  "polices": [
+    "/assets/polices/archivo.woff2"
+  ],
   "imagePartage": "grok/accueil-ouverture-1280.webp",
   "curseur": false
 }

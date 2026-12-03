@@ -13,7 +13,7 @@
   --accent: var(--balise);
   --police-titres: 'Archivo', 'Archivo secours', 'Arial Black', sans-serif;
   --police-texte: 'Instrument Sans', 'Instrument secours', system-ui, sans-serif;
-  --rayon: 10px;
+  --rayon: 14px;
   --largeur: 1280px;
   --texte-doux: #4A5560;
   --ligne: #D7D9D6;
@@ -23,8 +23,10 @@ h1, h2, h3 { font-family: var(--police-titres); font-weight: 800; font-stretch: 
 h2 { font-size: clamp(2rem, min(4.4vw, 7vh), 3.9rem); }
 h3 { font-size: clamp(1.2rem, 1.05rem + .5vw, 1.5rem); font-stretch: 108%; line-height: 1.15; }
 h1 em, h2 em { font-style: normal; color: var(--balise-fonce); }
-.surtitre { margin: 0 0 .8em; font-weight: 600; font-size: .95rem; color: var(--balise-fonce); display: flex; align-items: center; gap: .6em; }
-.surtitre::before { content: ""; width: 26px; height: 3px; border-radius: 2px; background: var(--balise); flex: none; }
+.surtitre { margin: 0 0 .8em; font-weight: 600; font-size: .95rem; color: var(--texte-doux); display: flex; align-items: center; gap: .6em; }
+.surtitre::before { content: ""; width: 26px; height: 3px; border-radius: 2px; background: var(--ardoise); flex: none; }
+:is(.rangs, .zone, .signes, .nuancier, .maison) .surtitre { color: var(--zinc-clair) !important; }
+:is(.rangs, .zone, .signes, .nuancier, .maison) .surtitre::before { background: var(--zinc); }
 .tete-section { max-width: 760px; margin-bottom: clamp(28px, 4vw, 52px); }
 .tete-section--ligne { max-width: none; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; }
 .tete-texte { font-size: clamp(1.05rem, 1rem + .25vw, 1.2rem); color: var(--texte-doux); margin: 0; }
@@ -41,7 +43,7 @@ h1 em, h2 em { font-style: normal; color: var(--balise-fonce); }
 .lien-fleche { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; font-weight: 700; text-decoration: none; color: inherit; }
 .lien-fleche::after { content: "→"; color: var(--balise-fonce); transition: transform .3s var(--courbe); }
 .lien-fleche:hover::after { transform: translateX(4px); }
-.pastille { width: 10px; height: 10px; border-radius: 50%; background: var(--balise); box-shadow: 0 0 0 4px rgba(242, 107, 48, .22); flex: none; }
+.pastille { width: 10px; height: 10px; border-radius: 50%; background: var(--ardoise); box-shadow: 0 0 0 4px rgba(31, 40, 48, .16); flex: none; }
 
 /* En-tête. */
 [data-entete] { background: var(--ciel); }
@@ -86,6 +88,7 @@ html.js[data-arrivee="intro"]:not(.secours) .ouverture-trait { transform: scaleX
 .ouv-intro { max-width: 34em; font-size: clamp(1.05rem, 1rem + .3vw, 1.25rem); color: var(--texte-doux); }
 .ouv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 18px; }
 .ouv-info { display: inline-flex; align-items: center; gap: .7em; font-weight: 700; margin: 0; }
+@media (max-width: 900px) { .ouv-info { padding: 6px 12px 6px 10px; border-radius: 999px; background: rgba(244, 243, 239, .9); } }
 /* État de départ des éléments de l'ouverture animés par le projet (avant le premier affichage). */
 html.js:not(.secours):not([data-arrivee="retour"]) .ouv-titre .ouv-ligne { transform: translate3d(0, 115%, 0); }
 html.js:not(.secours):not([data-arrivee="retour"]) .ouv-titre { opacity: 1; }
@@ -99,7 +102,18 @@ html.js:not(.secours):not([data-arrivee="retour"]) .ouv-titre { opacity: 1; }
 .ouv--accueil .ouv-texte > .ouv-titre { max-width: 860px; }
 .ouv--accueil .mention-ia { z-index: 3; }
 /* Le ciel respire : lent zoom en boucle sur la photo (la parallaxe déplace l'image, le zoom porte sur picture). */
-.ouv--accueil .ouv-fond picture { animation: respire 14s ease-in-out infinite alternate; transform-origin: 60% 40%; }
+.ouv--accueil .ouv-fond picture, .ouv-reflet { animation: respire 14s ease-in-out infinite alternate; transform-origin: 60% 40%; }
+/* Reflet du soleil qui glisse sur les ardoises mouillées : bande claire découpée par le masque du toit (outils/masques.py). */
+.ouv-reflet { position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background-image: linear-gradient(100deg, transparent 38%, rgba(255, 250, 238, .34) 47%, rgba(255, 255, 255, .55) 50%, rgba(255, 250, 238, .34) 53%, transparent 62%);
+  background-size: 260% 100%; background-repeat: no-repeat;
+  -webkit-mask: url(/assets/images/masques/ouverture-toit.png) 52% 69% / cover no-repeat; mask: url(/assets/images/masques/ouverture-toit.png) 52% 69% / cover no-repeat;
+  animation: respire 14s ease-in-out infinite alternate, reflet 7s cubic-bezier(.45, 0, .25, 1) infinite; }
+@keyframes reflet { 0% { background-position: 115% 0; } 60%, 100% { background-position: -15% 0; } }
+@media (max-width: 760px) and (orientation: portrait) {
+  .ouv-reflet { -webkit-mask: url(/assets/images/masques/ouverture-toit-mobile.png) 53% 64% / cover no-repeat; mask: url(/assets/images/masques/ouverture-toit-mobile.png) 53% 64% / cover no-repeat; }
+}
+@media (max-width: 760px) and (orientation: landscape) { .ouv-reflet { display: none; } }
 @keyframes respire { from { transform: scale(1); } to { transform: scale(1.06); } }
 @media (max-width: 760px) {
   .ouv--accueil { justify-content: flex-start; }
@@ -136,11 +150,11 @@ html.js:not(.secours):not([data-arrivee="retour"]) .bord-rangs span { opacity: 0
 .ouv--bandeau .ouv-titre { font-size: clamp(2.6rem, min(8vw, 12vh), 7.6rem); }
 .ouv-bas { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 40px; align-items: end; }
 .ouv-bas .ouv-actions { margin: 0; }
-.bandeau-cadre { position: relative; flex: 1 0 clamp(220px, 34svh, 420px); margin-top: clamp(20px, 3.5vh, 40px); }
+.bandeau-cadre { position: relative; flex: 1 0 clamp(220px, 34svh, 420px); margin-top: clamp(20px, 3.5vh, 40px); overflow: clip; }
 .bandeau-media { position: absolute; inset: 0; border-radius: 0; }
 html.js:not(.secours):not([data-arrivee="retour"]) .bandeau-media { clip-path: inset(0 100% 0 0); }
 .rouleau { position: absolute; width: 64px; height: auto; pointer-events: none; z-index: 3; }
-.rouleau--bandeau { top: -18px; left: 0; margin-left: -32px; }
+.rouleau--bandeau { top: 6%; left: 0; width: clamp(48px, 5vw, 76px); margin-left: calc(clamp(48px, 5vw, 76px) / -2); }
 html.js:not(.secours):not([data-arrivee="retour"]) .rouleau--bandeau { opacity: 0; }
 @media (max-width: 760px) {
   .ouv-bas { grid-template-columns: minmax(0, 1fr); }
@@ -166,7 +180,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .rouleau--bandeau { opacity: 
 .metiers, .services, .facades, .petits, .etapes, .prestations, .faq { padding-block: clamp(72px, 11vw, 140px); }
 .metiers-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 28px); }
 .metier-lien { display: grid; gap: 10px; text-decoration: none; color: inherit; position: relative; }
-.metier-media { aspect-ratio: 4 / 5; border-radius: 14px; }
+.metier-media { aspect-ratio: 3 / 4; border-radius: 14px; }
 .metier-num { position: absolute; top: 14px; left: 14px; z-index: 2; padding: 4px 10px; border-radius: 6px; background: var(--ciel); font: 800 .95rem/1.2 var(--police-titres); }
 .metier h3 { margin: 8px 0 0; font-size: clamp(1.35rem, 1.1rem + .8vw, 1.85rem); }
 .metier p { margin: 0; color: var(--texte-doux); }
@@ -179,11 +193,10 @@ html.js:not(.secours):not([data-arrivee="retour"]) .rouleau--bandeau { opacity: 
 .rangs .surtitre { color: var(--balise); }
 .rangs .tete-texte, .rangs p { color: #C9D0D4; }
 .rangs h2, .rangs h3 { color: var(--ciel); }
-.rangs-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: start; }
-.rangs-dessin { position: sticky; top: calc(var(--entete-h) + 8vh); }
-.toit-svg { width: 100%; height: auto; border-radius: 14px; }
-html.js:not(.secours):not([data-arrivee="retour"]) .toit-rang { transform: translate(0, 46px); opacity: 0; }
-.toit-faitage { transform-box: fill-box; transform-origin: 0 50%; }
+.rangs-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "dessin tete" "dessin corps"; grid-template-rows: auto 1fr; column-gap: clamp(28px, 6vw, 96px); align-items: start; }
+.rangs-tete { grid-area: tete; }
+.rangs-texte { grid-area: corps; }
+.rangs-dessin { grid-area: dessin; position: sticky; top: calc(var(--entete-h) + 6vh); }
 .rangs-etapes { list-style: none; margin: clamp(28px, 4vw, 48px) 0 36px; padding: 0; }
 .rang-etape { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 18px; padding-block: clamp(22px, 5vh, 56px); border-top: 1px solid #3A4752; }
 .rang-num { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 8px; border: 2px solid #56636E; font: 800 1.1rem/1 var(--police-titres); color: var(--ciel); }
@@ -192,9 +205,11 @@ html.js:not(.secours):not([data-arrivee="retour"]) .toit-rang { transform: trans
 .rang-etape p { margin: 0; }
 .rangs .bouton { color: var(--ardoise); }
 @media (max-width: 900px) {
-  .rangs-grille { grid-template-columns: minmax(0, 1fr); }
-  .rangs-dessin { position: relative; top: 0; }
+  .rangs-grille { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tete" "dessin" "corps"; grid-template-rows: auto; }
+  .rangs-dessin { position: relative; top: 0; margin-top: 28px; }
+  .rangs-etapes { margin-top: 20px; }
   .rang-etape { padding-block: 22px; }
+  .rangs { padding-bottom: 48px; }
 }
 
 /* Démoussage plein écran. */
@@ -209,20 +224,20 @@ html.js:not(.secours):not([data-arrivee="retour"]) .toit-rang { transform: trans
 @media (max-height: 500px) { .plein-mots { inset: auto 0 46% 0; font-size: 2rem; } .plein-legende { padding: 10px 16px; gap: 8px; } }
 
 /* Façades de l'accueil : image révélée d'un coup de rouleau. */
-.facades { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
+.facades { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
 .liste-traits { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 0; }
 .liste-traits li { padding: 12px 0; border-bottom: 1px solid var(--ligne); font-weight: 600; display: flex; align-items: center; gap: 12px; }
-.liste-traits li::before { content: ""; width: 14px; height: 8px; border-radius: 2px; background: var(--balise); flex: none; }
-.rouleau-cadre { position: relative; padding-top: 30px; }
-.rouleau-media { aspect-ratio: 3 / 2; border-radius: 14px; }
-.rouleau-cadre .rouleau { top: 0; left: 0; margin-left: -32px; }
-html.js:not(.secours):not([data-arrivee="retour"]) .rouleau-media { clip-path: inset(0 100% 0 0 round 14px); }
-@media (max-width: 900px) { .facades { grid-template-columns: minmax(0, 1fr); } .rouleau { width: 48px; } }
+.liste-traits li::before { content: ""; width: 14px; height: 8px; border-radius: 2px; background: var(--ardoise); flex: none; }
+.rouleau-cadre { position: relative; }
+.rouleau-cadre .rouleau { top: 8%; left: 0; width: clamp(54px, 6vw, 86px); margin-left: calc(clamp(54px, 6vw, 86px) / -2); }
+html.js:not(.secours):not([data-arrivee="retour"]) .rouleau-cadre .rouleau-media { clip-path: inset(0 100% 0 0 round 14px); }
+@media (max-width: 900px) { .facades { grid-template-columns: minmax(0, 1fr); } }
 
 /* Petits travaux. */
 .petits-grille { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.petit { background: #fff; border-radius: 14px; padding: 24px 22px 26px; border: 1px solid var(--ligne); }
-.petit h3 { margin: 16px 0 6px; font-size: 1.2rem; }
+.petit { display: grid; align-content: start; gap: 6px; }
+.petit-media { aspect-ratio: 4 / 3; border-radius: 14px; margin-bottom: 8px; }
+.petit h3 { margin: 0; }
 .petit p { margin: 0; color: var(--texte-doux); }
 .picto { width: 52px; height: 52px; fill: none; stroke: var(--ardoise); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .picto :is(path, circle) { stroke-dasharray: 160; stroke-dashoffset: 0; }
@@ -230,36 +245,32 @@ html.js:not(.secours):not([data-arrivee="retour"]) [data-anime="cascade"]:not(.v
 html.js:not(.secours):not([data-arrivee="retour"]) [data-anime="cascade"] .picto :is(path, circle) { transition: stroke-dashoffset 1.4s var(--courbe) calc(.25s + var(--i, 0) * 90ms); }
 .petits-lien { margin: 28px 0 0; }
 @media (max-width: 1000px) { .petits-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 520px) { .petits-grille { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .petits-grille { gap: 22px 12px; } .petits-grille .petit h3 { font-size: 1.08rem; } .petit-media { aspect-ratio: 1; } }
 
 /* Zone : plan schématique de Rennes sur fond ardoise. */
 .zone { background: var(--ardoise); color: var(--ciel); padding-block: clamp(72px, 10vw, 130px); }
 .zone .surtitre { color: var(--balise); }
 .zone p { color: #C9D0D4; }
-.zone-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
+.zone-grille { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(28px, 6vw, 96px); align-items: start; }
 .plan-svg { width: 100%; height: auto; overflow: visible; }
 .plan-nom { font: 800 30px var(--police-titres); fill: var(--ciel); }
 .plan-legende { font: 600 24px var(--police-texte); fill: var(--zinc-clair); }
 .plan-onde { transform-box: fill-box; transform-origin: center; }
 @media (max-width: 900px) { .zone-grille { grid-template-columns: minmax(0, 1fr); } }
 
-/* Étapes le long d'une gouttière (verticale sur téléphone : la descente). */
-.etapes-corps { position: relative; padding-top: 46px; }
-.gouttiere-svg { position: absolute; top: 0; left: 0; width: 100%; height: 26px; }
-.goutte { position: absolute; top: 18px; left: 0; width: 16px; height: 22px; margin-left: -8px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #6E8FA6; box-shadow: inset -3px -3px 0 rgba(0, 0, 0, .12); z-index: 2; }
-.etapes-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 32px); }
-.etape h3 { margin: 14px 0 6px; }
-.etape p { margin: 0; color: var(--texte-doux); }
-.etape-num { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #fff; border: 2px solid var(--ardoise); font: 800 1.1rem/1 var(--police-titres); }
-.etape.est-passe .etape-num { background: var(--ardoise); color: var(--ciel); }
-@media (max-width: 760px) {
-  .etapes-corps { padding-top: 0; padding-left: 52px; }
-  .gouttiere-svg { width: 26px; height: 100%; }
-  .gouttiere-svg path { display: none; }
-  .gouttiere-svg { background: linear-gradient(90deg, transparent 8px, #9AA6AE 8px 18px, transparent 18px); }
-  .goutte { top: 0; left: 13px; }
-  .etapes-liste { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-}
+/* Déroulé d'une demande, le long d'une descente d'eau (dans la section Rennes, fond ardoise). */
+.zone-etapes-titre { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); color: var(--ciel); margin-bottom: .3em; }
+.zone-etapes-texte { margin-bottom: 26px; }
+.etapes-corps { position: relative; padding-left: 64px; margin-bottom: 30px; }
+.descente { position: absolute; left: 18px; top: 6px; bottom: 6px; width: 12px; border-radius: 6px; background: linear-gradient(90deg, #7E8A92, #C9D0D4 45%, #8E9AA2); }
+.goutte { position: absolute; top: 0; left: 15px; width: 18px; height: 24px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #8FB4CC; box-shadow: inset -3px -3px 0 rgba(0, 0, 0, .15); z-index: 2; }
+.etapes-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.etape { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 14px; align-items: start; }
+.etape h4 { margin: 4px 0 4px; font: 800 1.2rem/1.2 var(--police-titres); font-stretch: 108%; color: var(--ciel); }
+.etape p { margin: 0; }
+.etape-num { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--ardoise-2); border: 2px solid #56636E; color: var(--ciel); font: 800 1.05rem/1 var(--police-titres); }
+.etape.est-passe .etape-num { background: var(--ciel); border-color: var(--ciel); color: var(--ardoise); }
+.zone-plan { margin-top: 18px; max-width: 520px; }
 
 /* Appel final : texture d'ardoise, rangs posés, faîtage orange. */
 .appel { position: relative; overflow: hidden; color: var(--ciel); background: var(--ardoise); padding-block: clamp(80px, 13vw, 170px); text-align: center; }
@@ -269,11 +280,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) [data-anime="cascade"] .picto
 .appel h2 { color: var(--ciel); max-width: 18ch; }
 .appel p { max-width: 40em; color: #D5DBDE; }
 .appel-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-.appel-rangs { width: 180px; height: auto; margin-bottom: 26px; fill: #3E4C58; }
-.appel-faitage { fill: var(--balise); }
 .appel .mention-ia { z-index: 3; }
-html.js:not(.secours):not([data-arrivee="retour"]) .appel-rangs g { transform: translate(0, 26px); opacity: 0; }
-html.js:not(.secours):not([data-arrivee="retour"]) .appel-faitage { transform: scaleX(0); transform-origin: 50% 50%; transform-box: fill-box; }
 
 /* Services (toiture, entretien). */
 .services-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 28px); }
@@ -323,7 +330,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .appel-faitage { transform: s
 .prestation { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(24px, 5vw, 72px); align-items: center; padding-block: clamp(24px, 4vw, 48px); border-top: 1px solid var(--ligne); }
 .prestation--inverse .prestation-media { order: 2; }
 .prestation-media { aspect-ratio: 4 / 3; border-radius: 14px; }
-.prestation-num { font: 900 clamp(2.4rem, 5vw, 4rem)/1.05 var(--police-titres); font-stretch: 120%; color: var(--balise-fonce); display: block; margin-bottom: 10px; }
+.prestation-num { font: 900 clamp(2.4rem, 5vw, 4rem)/1.05 var(--police-titres); font-stretch: 120%; color: var(--ardoise); display: block; margin-bottom: 10px; }
 .prestation p { color: var(--texte-doux); }
 @media (max-width: 900px) { .prestation { grid-template-columns: minmax(0, 1fr); } .prestation--inverse .prestation-media { order: 0; } }
 
@@ -515,7 +522,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .appel-faitage { transform: s
 /* Formulaire par étapes (module de la bibliothèque) : variables reliées à la palette. */
 .fpe { --couleur-texte: var(--ardoise); --couleur-texte-doux: var(--texte-doux); --couleur-accent: var(--ardoise); --couleur-sur-accent: var(--ciel);
   --couleur-fond: #fff; --couleur-surface: #fff; --couleur-ligne: var(--ligne); --couleur-secondaire: #B00020; --police-mono: var(--police-texte); padding-block: 0; }
-.fpe__carton { box-shadow: 0 30px 60px -40px rgba(31, 40, 48, .5); border-radius: 16px; }
+.fpe__carton { box-shadow: 0 30px 60px -40px rgba(31, 40, 48, .5); border-radius: 14px; }
 .fpe__titre { font-size: clamp(1.4rem, 2.4vw, 2rem); }
 .fpe__etat { text-transform: none; letter-spacing: 0; font-weight: 600; }
 .fpe__bouton { background: var(--balise); border-color: var(--balise); color: var(--ardoise); }
@@ -536,6 +543,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .appel-faitage { transform: s
 .fpe__etat { font-size: 13px !important; }
 
 .pied a { min-width: 44px; }
+@media (max-width: 600px) { .pied nav ul { display: flex; flex-wrap: wrap; column-gap: 22px; } .pied-grille { gap: 22px; } }
 /* Petits écrans bas (320×568) : titre, bouton et information clé dans le premier écran. */
 @media (max-width: 760px) and (max-height: 640px) {
   .ouv .surtitre, .devis-tete .surtitre { display: none; }
@@ -546,3 +554,49 @@ html.js:not(.secours):not([data-arrivee="retour"]) .appel-faitage { transform: s
 .devis-tete .ouv-actions { margin: 6px 0 0; }
 /* Formulaire dans une colonne étroite : les numéros seuls, le nom de l'étape est annoncé sous la barre. */
 @media (max-width: 1240px) { .fpe__nom { display: none; } .fpe__repere { flex: 0 0 auto; } .fpe__reperes { gap: 10px; } }
+
+/* v2 : titres de cartes plus affirmés (28 px au plus). */
+.service h3, .petit h3, .signe h3, .prestation h3 { font-size: clamp(1.3rem, 1.05rem + .7vw, 1.75rem); }
+
+/* « Posez le toit » : la vraie photo d'ardoises posée rang par rang sur ses liteaux, la dernière ardoise à glisser. */
+.toit-scene { position: relative; width: 100%; max-width: min(520px, calc((100svh - var(--entete-h) - 14vh) * .8)); }
+.toit-photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 14px;
+  background-color: #2B2521; background-image: repeating-linear-gradient(to bottom, transparent 0 calc(7.2% - 9px), #9A7650 calc(7.2% - 9px) 7.2%);
+  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .7); }
+.toit-rang { position: absolute; left: 0; right: 0; background-image: var(--photo); background-repeat: no-repeat; box-shadow: 0 7px 10px -6px rgba(0, 0, 0, .6); }
+html.js:not(.secours):not([data-arrivee="retour"]) .toit-rang { transform: translate(0, -60%); opacity: 0; }
+.toit-trou { position: absolute; left: 40%; width: 20%; z-index: 30; background-color: #2B2521; background-image: linear-gradient(to bottom, transparent 55%, #9A7650 55% 75%, transparent 75%); box-shadow: inset 0 6px 10px rgba(0, 0, 0, .6); }
+.toit-trou.est-pose { visibility: hidden; }
+.toit-faitage { position: absolute; left: 0; right: 0; top: 0; height: 7px; z-index: 31; background: var(--balise); transform: scaleX(0); transform-origin: 0 50%; transition: transform .9s var(--courbe); }
+.toit-scene.est-fini .toit-faitage { transform: scaleX(1); }
+.toit-photo .mention-ia { z-index: 32; }
+.toit-piece-place { position: absolute; left: 66%; top: -5%; width: 20%; aspect-ratio: auto; z-index: 5; touch-action: none; }
+.toit-piece { display: block; width: 100%; aspect-ratio: 20 / 9; min-height: 44px; padding: 0; border: 0; border-radius: 4px; cursor: grab; background-repeat: no-repeat;
+  box-shadow: 0 14px 24px -8px rgba(0, 0, 0, .65), 0 0 0 2px var(--balise); touch-action: none; }
+.toit-piece:active { cursor: grabbing; }
+.toit-scene.est-fini .toit-piece { box-shadow: none; cursor: default; pointer-events: none; }
+html.js:not(.secours):not([data-arrivee="retour"]) .toit-piece-place { opacity: 0; visibility: hidden; }
+:is(html.secours, html:not(.js)) .toit-piece-place { display: none; }
+:is(html.secours, html:not(.js)) .toit-trou { display: none; }
+.toit-aide { margin: 14px 0 0; font-weight: 600; color: var(--zinc-clair); }
+.toit-fini { margin: 0 0 24px; padding: 14px 18px; border-radius: 10px; background: var(--ardoise-2); border: 1px solid var(--balise); color: var(--ciel); font-weight: 600; }
+@media (max-width: 900px) { .toit-scene { margin-inline: auto; max-width: min(340px, calc((100svh - var(--entete-h) - 160px) * .8)); } .toit-aide { text-align: center; } }
+
+/* Nuancier sur la vraie photo : calques teintés découpés par masques, en multiplication. */
+.nf { min-width: 0; }
+.nf-photo { aspect-ratio: 3 / 2; border-radius: 14px; isolation: isolate; }
+.nf-calque { position: absolute; inset: 0; z-index: 1; opacity: 0; mix-blend-mode: multiply; pointer-events: none; transition: opacity .45s var(--courbe), background-color .45s var(--courbe);
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.nf-calque--mur { background-color: var(--nf-mur, transparent); -webkit-mask-image: url(/assets/images/masques/facade-murs.png); mask-image: url(/assets/images/masques/facade-murs.png); }
+.nf-calque--volet { background-color: var(--nf-volet, transparent); -webkit-mask-image: url(/assets/images/masques/facade-volets.png); mask-image: url(/assets/images/masques/facade-volets.png); }
+.nf[data-mur] .nf-calque--mur, .nf[data-volet] .nf-calque--volet { opacity: 1; }
+.nf-photo .mention-ia { z-index: 3; }
+.nf-choix { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 24px; margin-top: 18px; }
+.nf-note { grid-column: 1 / -1; margin: 4px 0 0; font-size: .92rem; }
+@media (max-width: 1100px) { .nf-choix { grid-template-columns: minmax(0, 1fr); } }
+.teinte { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px 0 8px; border-radius: 999px; border: 1px solid var(--ligne); background: #fff; color: var(--ardoise); font-weight: 600; font-size: .95rem; }
+.teinte[aria-pressed="true"] { border-color: var(--ardoise); box-shadow: inset 0 0 0 1px var(--ardoise); }
+.teintes legend { color: var(--ardoise); }
+.nuancier .teinte { background: transparent; color: var(--ciel); border-color: #56636E; }
+.nuancier .teinte[aria-pressed="true"] { border-color: var(--ciel); box-shadow: inset 0 0 0 1px var(--ciel); }
+.nuancier .teintes legend { color: var(--ciel); }

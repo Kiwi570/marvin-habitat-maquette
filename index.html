@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -34,14 +34,14 @@ if (alt) location.replace(new URL(alt.href).pathname + location.search + locatio
 setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4F3EF">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -106,11 +106,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ouv--accueil ecran" id="debut">
-  <figure class="media ouv-fond" data-grok data-iris-centre data-fx="parallaxe" data-fx-force="6" data-boucle-css style="--cadrage:52% 69%;--cadrage-mobile:53% 64%">
+  <figure class="media ouv-fond" data-grok data-iris-centre data-boucle-css style="--cadrage:52% 69%;--cadrage-mobile:53% 64%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w, /assets/images/grok/accueil-ouverture-2560.webp 2560w" sizes="100vw" alt="Maison au toit d&#39;ardoise après la pluie, le ciel s&#39;éclaircit" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
+  <span class="ouv-reflet" aria-hidden="true" data-effet="reflet-toit" data-boucle-css data-audit-ignorer></span>
   <div class="ouv-voile" aria-hidden="true"></div>
   <div class="conteneur ouv-texte">
     <p class="surtitre masque-ecran-tres-bas" data-anime="gsap">Couvreur, zingueur et peintre à Rennes</p>
@@ -124,13 +125,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="metiers conteneur" id="metiers">
-  <div class="tete-section">
-    <p class="surtitre" data-anime>Trois métiers</p>
-    <h2 data-anime="lignes">Le toit, les murs et les abords</h2>
+  <div class="tete-section tete-section--ligne">
+    <div>
+      <p class="surtitre" data-anime>Trois métiers</p>
+      <h2 data-anime="lignes">Le toit, les murs et les abords</h2>
+    </div>
     <p class="tete-texte" data-anime>Marvin Habitat s&#39;occupe de l&#39;enveloppe de la maison et de son entretien : un seul interlocuteur, du faîtage jusqu&#39;au jardin.</p>
   </div>
   <div class="metiers-grille">
-    <article class="metier" style="--decale:0">
+    <article class="metier">
       <a class="metier-lien" href="/toiture" data-libelle="Toiture">
         <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:38% 50%">
   <picture>
@@ -142,7 +145,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p data-anime style="--delai:0.08s">Couverture, réparation, rénovation, entretien, nettoyage, démoussage et gouttières.</p>
         <span class="lien-fleche" data-anime style="--delai:0.14s">Voir la toiture</span>
       </a>
-    </article><article class="metier" style="--decale:1">
+    </article><article class="metier">
       <a class="metier-lien" href="/facades" data-libelle="Façades">
         <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:19% 54%">
   <picture>
@@ -154,7 +157,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <p data-anime style="--delai:0.18s">Ravalement, peinture extérieure et intérieure, finitions du bâtiment.</p>
         <span class="lien-fleche" data-anime style="--delai:0.24000000000000002s">Voir les façades</span>
       </a>
-    </article><article class="metier" style="--decale:2">
+    </article><article class="metier">
       <a class="metier-lien" href="/entretien" data-libelle="Entretien">
         <figure class="media metier-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:38% 50%">
   <picture>
@@ -169,26 +172,35 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </article>
   </div>
 </section>
-<section class="rangs" id="rang-par-rang" data-effet="rangs-ardoise">
+<section class="rangs" id="rang-par-rang">
   <div class="conteneur rangs-grille">
-    <div class="rangs-dessin" data-collant-rangs><svg class="toit-svg" viewBox="0 0 640 520" role="img" aria-label="Dessin d&#39;une toiture d&#39;ardoises qui se pose rang par rang">
-    <defs><clipPath id="versant"><path d="M0 520 V110 L640 30 V520 Z"/></clipPath></defs>
-    <g clip-path="url(#versant)"><rect width="640" height="520" fill="#2A3640"/><path d="M0 520 V110 L640 30 V520 Z" fill="none" stroke="#3A4752" stroke-width="2"/><g class="toit-rang" data-rang="0"><rect x="-60.5" y="426" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="-58" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="1.5" y="426" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="4" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="63.5" y="426" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="66" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="125.5" y="426" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="128" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="187.5" y="426" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="190" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="249.5" y="426" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="252" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="311.5" y="426" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="314" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="373.5" y="426" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="376" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="435.5" y="426" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="438" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="497.5" y="426" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="500" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="559.5" y="426" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="562" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="621.5" y="426" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="624" y="428" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="683.5" y="426" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="686" y="428" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="1"><rect x="-29.5" y="396" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="-27" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="32.5" y="396" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="35" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="94.5" y="396" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="97" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="156.5" y="396" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="159" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="218.5" y="396" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="221" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="280.5" y="396" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="283" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="342.5" y="396" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="345" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="404.5" y="396" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="407" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="466.5" y="396" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="469" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="528.5" y="396" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="531" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="590.5" y="396" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="593" y="398" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="652.5" y="396" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="655" y="398" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="2"><rect x="-60.5" y="366" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="-58" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="1.5" y="366" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="4" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="63.5" y="366" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="66" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="125.5" y="366" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="128" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="187.5" y="366" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="190" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="249.5" y="366" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="252" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="311.5" y="366" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="314" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="373.5" y="366" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="376" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="435.5" y="366" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="438" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="497.5" y="366" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="500" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="559.5" y="366" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="562" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="621.5" y="366" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="624" y="368" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="683.5" y="366" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="686" y="368" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="3"><rect x="-29.5" y="336" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="-27" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="32.5" y="336" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="35" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="94.5" y="336" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="97" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="156.5" y="336" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="159" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="218.5" y="336" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="221" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="280.5" y="336" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="283" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="342.5" y="336" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="345" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="404.5" y="336" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="407" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="466.5" y="336" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="469" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="528.5" y="336" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="531" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="590.5" y="336" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="593" y="338" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="652.5" y="336" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="655" y="338" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="4"><rect x="-60.5" y="306" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="-58" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="1.5" y="306" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="4" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="63.5" y="306" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="66" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="125.5" y="306" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="128" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="187.5" y="306" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="190" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="249.5" y="306" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="252" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="311.5" y="306" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="314" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="373.5" y="306" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="376" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="435.5" y="306" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="438" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="497.5" y="306" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="500" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="559.5" y="306" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="562" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="621.5" y="306" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="624" y="308" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="683.5" y="306" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="686" y="308" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="5"><rect x="-29.5" y="276" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="-27" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="32.5" y="276" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="35" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="94.5" y="276" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="97" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="156.5" y="276" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="159" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="218.5" y="276" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="221" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="280.5" y="276" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="283" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="342.5" y="276" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="345" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="404.5" y="276" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="407" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="466.5" y="276" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="469" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="528.5" y="276" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="531" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="590.5" y="276" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="593" y="278" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="652.5" y="276" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="655" y="278" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="6"><rect x="-60.5" y="246" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="-58" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="1.5" y="246" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="4" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="63.5" y="246" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="66" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="125.5" y="246" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="128" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="187.5" y="246" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="190" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="249.5" y="246" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="252" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="311.5" y="246" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="314" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="373.5" y="246" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="376" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="435.5" y="246" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="438" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="497.5" y="246" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="500" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="559.5" y="246" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="562" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="621.5" y="246" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="624" y="248" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="683.5" y="246" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="686" y="248" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="7"><rect x="-29.5" y="216" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="-27" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="32.5" y="216" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="35" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="94.5" y="216" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="97" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="156.5" y="216" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="159" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="218.5" y="216" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="221" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="280.5" y="216" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="283" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="342.5" y="216" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="345" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="404.5" y="216" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="407" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="466.5" y="216" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="469" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="528.5" y="216" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="531" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="590.5" y="216" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="593" y="218" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="652.5" y="216" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="655" y="218" width="54" height="2" rx="1" fill="#6C7B86"/></g><g class="toit-rang" data-rang="8"><rect x="-60.5" y="186" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="-58" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="1.5" y="186" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="4" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="63.5" y="186" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="66" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="125.5" y="186" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="128" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="187.5" y="186" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="190" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="249.5" y="186" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="252" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="311.5" y="186" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="314" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="373.5" y="186" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="376" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="435.5" y="186" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="438" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="497.5" y="186" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="500" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="559.5" y="186" width="59" height="58" rx="3" fill="#4A5966" stroke="#1C252C" stroke-width="1.5"/><rect x="562" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="621.5" y="186" width="59" height="58" rx="3" fill="#41505C" stroke="#1C252C" stroke-width="1.5"/><rect x="624" y="188" width="54" height="2" rx="1" fill="#6C7B86"/><rect x="683.5" y="186" width="59" height="58" rx="3" fill="#384652" stroke="#1C252C" stroke-width="1.5"/><rect x="686" y="188" width="54" height="2" rx="1" fill="#6C7B86"/></g></g>
-    <path class="toit-faitage" d="M0 110 L640 30" stroke="#F26B30" stroke-width="7" stroke-linecap="round"/>
-    <path class="toit-gouttiere" d="M-10 506 H650" stroke="#9AA6AE" stroke-width="12" stroke-linecap="round"/>
-  </svg></div>
-    <div class="rangs-texte">
+    <div class="rangs-tete">
       <p class="surtitre" data-anime>La toiture</p>
-      <h2 data-anime="lignes">Le toit, rang par rang</h2>
-      <p class="tete-texte" data-anime>Une toiture se pose du bas vers le haut : chaque rang recouvre le précédent. On la répare et on l&#39;entretient avec la même logique.</p>
+      <h2 data-anime="lignes">Posez le toit, rang par rang</h2>
+      <p class="tete-texte" data-anime>Une toiture se pose du bas vers le haut : chaque rang recouvre le précédent. Faites défiler pour poser les rangs, puis glissez la dernière ardoise à sa place.</p>
+    </div>
+    <div class="rangs-dessin"><div class="toit-scene">
+    <div class="toit-photo" data-visuel role="img" aria-label="Toit d&#39;ardoises qui se pose rang par rang sur ses liteaux" style="--photo:url(/assets/images/grok/appel-ardoise-1280.webp)">
+      <span class="toit-rang" data-rang="0" data-effet="rangs-ardoise" style="z-index:20;top:0%;height:11.10%;background-size:auto 900.90%;background-position:50% 0.000%"></span><span class="toit-rang" data-rang="1" data-effet="rangs-ardoise" style="z-index:19;top:11.1%;height:7.20%;background-size:auto 1388.89%;background-position:50% 11.961%"></span><span class="toit-rang" data-rang="2" data-effet="rangs-ardoise" style="z-index:18;top:18.3%;height:7.20%;background-size:auto 1388.89%;background-position:50% 19.720%"></span><span class="toit-rang" data-rang="3" data-effet="rangs-ardoise" style="z-index:17;top:25.5%;height:7.60%;background-size:auto 1315.79%;background-position:50% 27.597%"></span><span class="toit-rang" data-rang="4" data-effet="rangs-ardoise" style="z-index:16;top:33.1%;height:7.70%;background-size:auto 1298.70%;background-position:50% 35.861%"></span><span class="toit-rang" data-rang="5" data-effet="rangs-ardoise" style="z-index:15;top:40.8%;height:7.70%;background-size:auto 1298.70%;background-position:50% 44.204%"></span><span class="toit-rang" data-rang="6" data-effet="rangs-ardoise" style="z-index:14;top:48.5%;height:7.40%;background-size:auto 1351.35%;background-position:50% 52.376%"></span><span class="toit-rang" data-rang="7" data-effet="rangs-ardoise" style="z-index:13;top:55.9%;height:7.60%;background-size:auto 1315.79%;background-position:50% 60.498%"></span><span class="toit-rang" data-rang="8" data-effet="rangs-ardoise" style="z-index:12;top:63.5%;height:7.50%;background-size:auto 1333.33%;background-position:50% 68.649%"></span><span class="toit-rang" data-rang="9" data-effet="rangs-ardoise" style="z-index:11;top:71%;height:7.60%;background-size:auto 1315.79%;background-position:50% 76.840%"></span><span class="toit-rang" data-rang="10" data-effet="rangs-ardoise" style="z-index:10;top:78.6%;height:7.70%;background-size:auto 1298.70%;background-position:50% 85.157%"></span><span class="toit-rang" data-rang="11" data-effet="rangs-ardoise" style="z-index:9;top:86.3%;height:13.70%;background-size:auto 729.93%;background-position:50% 100.000%"></span>
+      <span class="toit-trou" style="top:11.1%;height:7.20%"></span>
+      <span class="toit-faitage" aria-hidden="true"></span>
+      <span class="mention-ia">Illustration générée</span>
+    </div>
+    <div class="toit-piece-place" data-grille="manipuler retour">
+      <button type="button" class="toit-piece" data-effet="pose-ardoise" aria-label="Poser la dernière ardoise" style="background-image:url(/assets/images/grok/appel-ardoise-1280.webp);background-size:auto 1388.89%;background-position:50% 11.961%"></button>
+    </div>
+  </div>
+  <p class="toit-aide" data-toit-aide aria-live="polite">Glissez l&#39;ardoise dans le trou, ou touchez-la.</p></div>
+    <div class="rangs-texte">
       <ol class="rangs-etapes">
         <li class="rang-etape" data-etape-rang="0"><span class="rang-num" aria-hidden="true">1</span><div><h3>Réparer</h3><p>Une ardoise ou une tuile qui a glissé, un faîtage qui bouge, une tache au plafond après la pluie : on remplace ce qui doit l&#39;être, sans refaire tout le toit.</p></div></li><li class="rang-etape" data-etape-rang="1"><span class="rang-num" aria-hidden="true">2</span><div><h3>Nettoyer et démousser</h3><p>La mousse garde l&#39;humidité contre la couverture. Un nettoyage et un démoussage réguliers aident le toit à durer.</p></div></li><li class="rang-etape" data-etape-rang="2"><span class="rang-num" aria-hidden="true">3</span><div><h3>Poser les gouttières</h3><p>Des gouttières bien posées recueillent l&#39;eau du toit et l&#39;éloignent des murs.</p></div></li><li class="rang-etape" data-etape-rang="3"><span class="rang-num" aria-hidden="true">4</span><div><h3>Rénover</h3><p>Quand la couverture a fait son temps, on la rénove, rang après rang.</p></div></li>
       </ol>
+      <p class="toit-fini" data-toit-fini hidden>Le toit est fermé : il ne reste plus qu&#39;à l&#39;entretenir.</p>
       <p data-anime><a href="/toiture" class="bouton" data-libelle="Toiture">Tout sur la toiture</a></p>
     </div>
   </div>
 </section>
-<section class="plein" id="demoussage" data-fx="plein-ecran" style="--fx-longueur:200svh" data-fx-depart="inset(14% 18% 14% 18% round 18px)">
+<section class="plein" id="demoussage" data-fx="plein-ecran" data-fx-depart="inset(14% 18% 14% 18% round 18px)" style="--fx-longueur:170svh">
   <div data-collant>
     <figure class="media " data-grok data-fx-cible style="--cadrage:53% 55%;--cadrage-mobile:49% 57%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/demoussage-mobile-640.webp 640w, /assets/images/grok/demoussage-mobile-1080.webp 1080w" sizes="100vw">
@@ -204,20 +216,36 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="facades-texte">
     <p class="surtitre" data-anime>Façades et peinture</p>
     <h2 data-anime="lignes">Des murs qui retrouvent leur couleur</h2>
-    <p data-anime>On prépare les supports, puis on peint : la façade comme les pièces de la maison.</p>
+    <p data-anime>On prépare les supports, puis on peint. Essayez une teinte sur cette façade : murs et volets.</p>
     <ul class="liste-traits" data-anime="cascade">
       <li>Ravalement de façades</li><li>Peinture extérieure</li><li>Peinture intérieure</li><li>Finitions du bâtiment</li>
     </ul>
     <p data-anime><a href="/facades" class="lien-fleche" data-libelle="Façades">Voir les façades</a></p>
   </div>
-  <div class="rouleau-cadre" data-effet="coup-de-rouleau">
-    <figure class="media rouleau-media" data-grok style="--cadrage:55% 63%;--cadrage-mobile:50% 63%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-facade-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 55vw">
-    <img src="/assets/images/grok/accueil-facade-1280.webp" srcset="/assets/images/grok/accueil-facade-640.webp 640w, /assets/images/grok/accueil-facade-1280.webp 1280w, /assets/images/grok/accueil-facade-1920.webp 1920w, /assets/images/grok/accueil-facade-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 55vw" alt="Façade blanche fraîchement repeinte, volets gris" width="1280" height="853" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
-    <svg class="rouleau" viewBox="0 0 90 220" aria-hidden="true" data-audit-ignorer><rect x="8" y="4" width="74" height="34" rx="17" fill="#F4F3EF" stroke="#1F2830" stroke-width="3"/><path d="M45 38 V70 H64 V210" fill="none" stroke="#1F2830" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="56" y="150" width="16" height="66" rx="6" fill="#F26B30"/></svg>
+  <div class="nf" id="nuancier-accueil" data-nuancier>
+  <div class="nf-cadre rouleau-cadre" data-effet="coup-de-rouleau">
+    <figure class="media nf-photo rouleau-media" data-grok style="--cadrage:50% 50%">
+      <img src="/assets/images/grok/accueil-facade-1280.webp" srcset="/assets/images/grok/accueil-facade-640.webp 640w, /assets/images/grok/accueil-facade-1280.webp 1280w, /assets/images/grok/accueil-facade-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 56vw" alt="Façade blanche aux volets gris, dont on peut changer les couleurs" width="1920" height="1280" loading="lazy" decoding="async">
+      <span class="nf-calque nf-calque--mur" aria-hidden="true"></span>
+      <span class="nf-calque nf-calque--volet" aria-hidden="true"></span>
+      <figcaption class="mention-ia">Illustration générée</figcaption>
+    </figure>
+    <svg class="rouleau" viewBox="0 0 100 260" aria-hidden="true" data-audit-ignorer><rect x="28" y="6" width="44" height="150" rx="22" fill="#F4F3EF" stroke="#1F2830" stroke-width="4"/><path d="M36 30v102M50 22v118M64 30v102" stroke="#C9D0D4" stroke-width="3" stroke-linecap="round"/><path d="M50 156v22h28v58" fill="none" stroke="#1F2830" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="68" y="196" width="20" height="62" rx="8" fill="#F26B30"/></svg>
   </div>
+  <div class="nf-choix">
+    <fieldset class="teintes" data-teintes="mur">
+      <legend>Murs</legend>
+      <button type="button" class="teinte" style="--t:#F4F3EF" data-teinte="" aria-pressed="true"><span class="teinte-pastille" aria-hidden="true"></span>D&#39;origine</button>
+      <button type="button" class="teinte" style="--t:#D9DCDB" data-teinte="#D9DCDB" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Gris perle</button><button type="button" class="teinte" style="--t:#E6D9C2" data-teinte="#E6D9C2" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Sable</button><button type="button" class="teinte" style="--t:#E3C79A" data-teinte="#E3C79A" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Ocre doux</button>
+    </fieldset>
+    <fieldset class="teintes" data-teintes="volet">
+      <legend>Volets</legend>
+      <button type="button" class="teinte" style="--t:#BFC5C7" data-teinte="" aria-pressed="true"><span class="teinte-pastille" aria-hidden="true"></span>D&#39;origine</button>
+      <button type="button" class="teinte" style="--t:#3C4852" data-teinte="#3C4852" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Gris ardoise</button><button type="button" class="teinte" style="--t:#2F5D8A" data-teinte="#2F5D8A" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Bleu breton</button><button type="button" class="teinte" style="--t:#7FA79A" data-teinte="#7FA79A" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Vert d&#39;eau</button><button type="button" class="teinte" style="--t:#9C3D2E" data-teinte="#9C3D2E" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>Rouge brique</button>
+    </fieldset>
+    <p class="note nf-note">Aperçu illustratif sur une illustration générée : les teintes réelles se choisissent sur nuancier, avec vous, et selon les règles de votre commune.</p>
+  </div>
+</div>
 </section>
 <section class="petits conteneur" id="petits-travaux">
   <div class="tete-section tete-section--ligne">
@@ -228,7 +256,23 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="tete-texte" data-anime>Entre deux chantiers, Marvin Habitat s&#39;occupe aussi de l&#39;entretien courant de la maison et de ses abords.</p>
   </div>
   <ul class="petits-grille" data-anime="cascade">
-    <li class="petit"><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M8 40h32"/><path d="M14 40V26c0-5 4-9 10-9s10 4 10 9v14"/><path d="M24 17V8M24 12l-5-4M24 12l5-4"/></svg><h3>Petits travaux de jardinage</h3><p>Haies, pelouse, allées : le jardin reste net.</p></li><li class="petit"><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M12 40l4-16h16l4 16z"/><path d="M18 24V12h12v12"/><path d="M14 33h20"/></svg><h3>Nettoyage de bâtiments</h3><p>Nettoyage courant des parties communes et des locaux.</p></li><li class="petit"><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M10 38l14-14"/><path d="M27 21a7 7 0 1 0 9-9l-4 4-4-1-1-4 4-4a7 7 0 0 0-9 9"/><path d="M8 40l4-4"/></svg><h3>Homme toutes mains</h3><p>Une étagère à poser, une porte qui frotte, un petit dépannage.</p></li><li class="petit"><svg class="picto" viewBox="0 0 48 48" aria-hidden="true" data-visuel><path d="M6 34h36v6H6z"/><path d="M10 34v-8h28v8"/><path d="M14 26v-6h20v6"/><path d="M18 20v-6"/><path d="M30 20v-6"/></svg><h3>Ferraille et palettes</h3><p>Récupération de la ferraille et des palettes en bois.</p></li>
+    <li class="petit"><figure class="media petit-media" data-grok style="--cadrage:56% 48%">
+  <picture>
+    <img src="/assets/images/grok/entretien-ouverture-1600.webp" srcset="/assets/images/grok/entretien-ouverture-1024.webp 1024w, /assets/images/grok/entretien-ouverture-1168.webp 1168w, /assets/images/grok/entretien-ouverture-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 25vw" alt="Jardin entretenu derrière une maison au toit d&#39;ardoise" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><h3>Petits travaux de jardinage</h3><p>Haies, pelouse, allées : le jardin reste net.</p></li><li class="petit"><figure class="media petit-media" data-grok style="--cadrage:50% 48%">
+  <picture>
+    <img src="/assets/images/grok/entretien-nettoyage-800.webp" srcset="/assets/images/grok/entretien-nettoyage-640.webp 640w, /assets/images/grok/entretien-nettoyage-800.webp 800w" sizes="(max-width: 760px) 100vw, 25vw" alt="Hall d&#39;immeuble propre, sol fraîchement lavé" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><h3>Nettoyage de bâtiments</h3><p>Nettoyage courant des parties communes et des locaux.</p></li><li class="petit"><figure class="media petit-media" data-grok style="--cadrage:50% 52%">
+  <picture>
+    <img src="/assets/images/grok/entretien-bricolage-800.webp" srcset="/assets/images/grok/entretien-bricolage-640.webp 640w, /assets/images/grok/entretien-bricolage-800.webp 800w" sizes="(max-width: 760px) 100vw, 25vw" alt="Sac à outils à côté d&#39;une étagère posée" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><h3>Homme toutes mains</h3><p>Une étagère à poser, une porte qui frotte, un petit dépannage.</p></li><li class="petit"><figure class="media petit-media" data-grok style="--cadrage:50% 42%">
+  <picture>
+    <img src="/assets/images/grok/entretien-debarras-800.webp" srcset="/assets/images/grok/entretien-debarras-640.webp 640w, /assets/images/grok/entretien-debarras-800.webp 800w" sizes="(max-width: 760px) 100vw, 25vw" alt="Palettes en bois et ferraille triées dans une cour" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure><h3>Ferraille et palettes</h3><p>Récupération de la ferraille et des palettes en bois.</p></li>
   </ul>
   <p class="petits-lien" data-anime><a href="/entretien" class="lien-fleche" data-libelle="Entretien">Voir l&#39;entretien</a></p>
 </section>
@@ -238,43 +282,39 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre" data-anime>Où intervient Marvin Habitat</p>
       <h2 data-anime="lignes">Basé à Rennes</h2>
       <p data-anime>L&#39;entreprise travaille depuis Rennes. Vous êtes ailleurs en Ille-et-Vilaine ? Indiquez votre commune dans la demande : on vous dit si l&#39;on peut venir.</p>
+      <div class="zone-plan" data-fx="trace" data-visuel><svg class="plan-svg" viewBox="0 0 600 440" role="img" aria-label="Plan schématique de Rennes : la rocade, la Vilaine et le centre">
+    <path class="plan-vilaine" data-fx-trait d="M10 318 C 80 300, 150 262, 214 254 S 318 246, 362 228 S 468 196, 590 206" fill="none" stroke="#6E8FA6" stroke-width="7" stroke-linecap="round"/>
+    <path class="plan-rocade" data-fx-trait d="M286 66 C 352 58, 420 80, 462 122 C 500 160, 506 214, 494 262 C 480 318, 430 360, 370 378 C 306 398, 232 392, 180 360 C 128 328, 98 276, 104 222 C 110 168, 146 120, 196 92 C 222 78, 254 69, 286 66 Z" fill="none" stroke="#C9D0D4" stroke-width="5"/>
+    <g class="plan-routes" stroke="#56636E" stroke-width="2.5" fill="none" stroke-linecap="round">
+      <path data-fx-trait d="M300 222 L292 18"/><path data-fx-trait d="M300 222 L590 104"/><path data-fx-trait d="M300 222 L566 420"/><path data-fx-trait d="M300 222 L70 430"/><path data-fx-trait d="M300 222 L12 112"/>
+    </g>
+    <g class="plan-centre"><circle class="plan-onde" data-effet="plan-rennes" cx="300" cy="222" r="16" fill="none" stroke="#F26B30" stroke-width="3"/><circle cx="300" cy="222" r="11" fill="#F26B30"/></g>
+    <text x="318" y="214" class="plan-nom">Rennes</text>
+    <text x="474" y="96" class="plan-legende">Rocade</text>
+    <text x="30" y="352" class="plan-legende">La Vilaine</text>
+  </svg></div>
+    </div>
+    <div class="zone-etapes" id="etapes">
+      <h3 class="zone-etapes-titre" data-anime>Une demande en quatre étapes</h3>
+      <p class="zone-etapes-texte" data-anime>Sans engagement de votre part tant que le devis n&#39;est pas accepté.</p>
+      <div class="etapes-corps" data-effet="goutte-gouttiere">
+        <span class="descente" aria-hidden="true" data-visuel></span>
+        <span class="goutte" aria-hidden="true"></span>
+        <ol class="etapes-liste">
+          <li class="etape"><span class="etape-num" aria-hidden="true">1</span><div><h4>Vous décrivez</h4><p>Le type de travaux, votre commune, quelques photos si vous en avez.</p></div></li><li class="etape"><span class="etape-num" aria-hidden="true">2</span><div><h4>On en parle</h4><p>Marvin vous recontacte pour préciser le besoin.</p></div></li><li class="etape"><span class="etape-num" aria-hidden="true">3</span><div><h4>Le devis</h4><p>Vous recevez un devis pour les travaux discutés.</p></div></li><li class="etape"><span class="etape-num" aria-hidden="true">4</span><div><h4>Les travaux</h4><p>Ils sont réalisés à la date convenue ensemble.</p></div></li>
+        </ol>
+      </div>
       <p data-anime><a href="/devis" class="bouton" data-libelle="Devis">Indiquer ma commune</a></p>
     </div>
-    <div class="zone-plan" data-fx="trace" data-visuel><svg class="plan-svg" viewBox="0 0 600 460" role="img" aria-label="Plan schématique de Rennes : la rocade, la Vilaine et le centre">
-    <path class="plan-vilaine" data-fx-trait d="M10 330 C 90 300, 150 270, 220 262 S 330 250, 370 236 S 470 200, 590 210" fill="none" stroke="#6E8FA6" stroke-width="7" stroke-linecap="round"/>
-    <path class="plan-rocade" data-fx-trait d="M300 72 C 392 70, 470 112, 492 190 C 512 262, 478 336, 404 372 C 336 404, 252 404, 188 370 C 120 334, 96 262, 112 196 C 130 124, 208 74, 300 72 Z" fill="none" stroke="#C9D0D4" stroke-width="5" stroke-dasharray="1 0"/>
-    <g class="plan-routes" stroke="#56636E" stroke-width="2.5" fill="none" stroke-linecap="round">
-      <path data-fx-trait d="M300 230 L300 20"/><path data-fx-trait d="M300 230 L590 120"/><path data-fx-trait d="M300 230 L560 430"/><path data-fx-trait d="M300 230 L60 440"/><path data-fx-trait d="M300 230 L10 120"/>
-    </g>
-    <g class="plan-centre"><circle class="plan-onde" data-effet="plan-rennes" cx="300" cy="230" r="16" fill="none" stroke="#F26B30" stroke-width="3"/><circle cx="300" cy="230" r="11" fill="#F26B30"/></g>
-    <text x="318" y="222" class="plan-nom">Rennes</text>
-    <text x="470" y="96" class="plan-legende">Rocade</text>
-    <text x="40" y="360" class="plan-legende">La Vilaine</text>
-  </svg></div>
-  </div>
-</section>
-<section class="etapes conteneur" id="etapes">
-  <div class="tete-section">
-    <p class="surtitre" data-anime>Comment se passe une demande</p>
-    <h2 data-anime="lignes">Quatre étapes, du premier message au chantier</h2>
-    <p class="tete-texte" data-anime>Une demande simple, sans engagement de votre part tant que le devis n&#39;est pas accepté.</p>
-  </div>
-  <div class="etapes-corps" data-effet="goutte-gouttiere">
-    <svg class="gouttiere-svg" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true" data-visuel><path class="gouttiere-trait" d="M0 14 H1000" stroke="#9AA6AE" stroke-width="10" stroke-linecap="round"/><path d="M0 9 H1000" stroke="#D5DBDE" stroke-width="2"/></svg>
-    <span class="goutte" aria-hidden="true"></span>
-    <ol class="etapes-liste">
-      <li class="etape"><span class="etape-num" aria-hidden="true">1</span><h3>Vous décrivez</h3><p>Le type de travaux, votre commune, quelques photos si vous en avez.</p></li><li class="etape"><span class="etape-num" aria-hidden="true">2</span><h3>On en parle</h3><p>Marvin vous recontacte pour préciser le besoin.</p></li><li class="etape"><span class="etape-num" aria-hidden="true">3</span><h3>Le devis</h3><p>Vous recevez un devis pour les travaux discutés.</p></li><li class="etape"><span class="etape-num" aria-hidden="true">4</span><h3>Les travaux</h3><p>Ils sont réalisés à la date convenue ensemble.</p></li>
-    </ol>
   </div>
 </section>
 <section class="appel" id="appel">
   <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-ardoise-mobile-640.webp 640w" sizes="100vw">
-    <img src="/assets/images/grok/appel-ardoise-1280.webp" srcset="/assets/images/grok/appel-ardoise-640.webp 640w, /assets/images/grok/appel-ardoise-1280.webp 1280w, /assets/images/grok/appel-ardoise-1920.webp 1920w, /assets/images/grok/appel-ardoise-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/toiture-renovation-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/toiture-renovation-1280.webp" srcset="/assets/images/grok/toiture-renovation-640.webp 640w, /assets/images/grok/toiture-renovation-1280.webp 1280w, /assets/images/grok/toiture-renovation-1920.webp 1920w, /assets/images/grok/toiture-renovation-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <div class="conteneur appel-contenu">
-    <svg class="appel-rangs" viewBox="0 0 240 60" aria-hidden="true" data-effet="rangs-ardoise" data-rangs-appel><g><rect x="0" y="40" width="38" height="20" rx="2"/><rect x="40" y="40" width="38" height="20" rx="2"/><rect x="80" y="40" width="38" height="20" rx="2"/><rect x="120" y="40" width="38" height="20" rx="2"/><rect x="160" y="40" width="38" height="20" rx="2"/><rect x="200" y="40" width="38" height="20" rx="2"/></g><g><rect x="20" y="22" width="38" height="20" rx="2"/><rect x="60" y="22" width="38" height="20" rx="2"/><rect x="100" y="22" width="38" height="20" rx="2"/><rect x="140" y="22" width="38" height="20" rx="2"/><rect x="180" y="22" width="38" height="20" rx="2"/></g><g><rect x="40" y="4" width="38" height="20" rx="2"/><rect x="80" y="4" width="38" height="20" rx="2"/><rect x="120" y="4" width="38" height="20" rx="2"/><rect x="160" y="4" width="38" height="20" rx="2"/></g><rect class="appel-faitage" x="38" y="0" width="164" height="3" rx="1.5"/></svg>
     <h2 data-anime="lignes">Un toit qui fuit, une façade à reprendre ?</h2>
     <p data-anime>Décrivez vos travaux en quelques étapes : type de chantier, commune, photos si vous en avez.</p>
     <p class="appel-actions" data-anime>

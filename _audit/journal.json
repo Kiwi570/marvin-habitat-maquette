@@ -91,6 +91,68 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Pas de site actuel : relevé fait sur la fiche Pappers. AM 64 / ERG 64 écartée (établissements fermés, autre dirigeant)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "toiture",
+        "facades",
+        "entretien",
+        "devis",
+        "404"
+      ],
+      "demande": "Lots 1 et 2 de l'audit complet de la v1 : corrections rapides, jeux sur photo (toit à poser, nuancier) et premier écran vivant.",
+      "etapes": [
+        {
+          "etape": "construction : lot 1 (corrections) et lot 2 (jeux sur photo, premier écran)",
+          "budget": 40,
+          "debut": "2026-12-03T18:07:00+01:00",
+          "fin": "2026-12-03T18:33:00+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films",
+          "budget": 5,
+          "debut": "2026-12-03T18:33:00+01:00",
+          "fin": "2026-12-03T18:36:00+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-03T18:36:00+01:00",
+          "fin": "2026-12-03T19:00:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-03T19:00:00+01:00",
+          "fin": "2026-12-03T19:04:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [
+        "formulaire-par-etapes"
+      ],
+      "audit": {
+        "niveau": "standard + passe des formats (complet mesures, ecran)",
+        "echecsPremierPassage": 1,
+        "relances": 2,
+        "corrections": [
+          "contraste de « Basé à Rennes (35) » sur la photo d'ouverture au téléphone (pastille claire)",
+          "« à compléter » retiré du formulaire de devis (noté dans le README)",
+          "scène du toit : la dernière ardoise apparaît pendant que la scène est entière à l'écran, et n'est plus ramenée à son départ par un rafraîchissement de ScrollTrigger",
+          "téléphone : titre de la scène avant la photo, petits travaux sur deux colonnes, pied compact, démoussage qui part d'un cadre plus large (écran presque vide supprimé)",
+          "accueil ramené à 10 écrans sur ordinateur (démoussage 170svh)"
+        ]
+      },
+      "effetsRetires": [
+        "maison dessinée du nuancier (remplacée par la photo)",
+        "toit dessiné en SVG (remplacé par la photo d'ardoises en rangs)"
+      ],
+      "grilleDispenses": {},
+      "notes": "Masques des murs, des volets et du toit calculés sur les images (outils/masques.py)."
     }
   ]
 }

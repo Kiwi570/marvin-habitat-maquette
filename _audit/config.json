@@ -1,6 +1,23 @@
 {
   "siteActuel": "marvin-habitat.invalid",
-  "pagesTypes": ["/", "/toiture", "/facades", "/entretien", "/devis"],
-  "effets": ["rangs-ardoise", "ardoises-bord", "coup-de-rouleau", "rouleau-bandeau", "goutte-gouttiere", "plan-rennes", "nuancier"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/toiture",
+    "/facades",
+    "/entretien",
+    "/devis"
+  ],
+  "effets": [
+    "rangs-ardoise",
+    "pose-ardoise",
+    "reflet-toit",
+    "ardoises-bord",
+    "coup-de-rouleau",
+    "rouleau-bandeau",
+    "goutte-gouttiere",
+    "plan-rennes"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

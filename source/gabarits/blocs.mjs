@@ -16,19 +16,50 @@ const PICTOS = {
 };
 export const picto = (nom, classe = 'picto') => html`<svg class="${classe}" viewBox="0 0 48 48" aria-hidden="true" data-visuel>${brut(PICTOS[nom] || '')}</svg>`;
 
-/* Appel final : fond d'ardoise, bouton vers le devis (avec le sujet de la page). */
-export const appel = (c, { sujet = '', id = 'appel' } = {}) => html`<section class="appel" id="${id}">
-  ${c.media({ nom: 'grok/appel-ardoise', alt: '', classe: 'appel-fond', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+/* Appel final : photo assombrie, titre propre à la page, bouton vers le devis (avec le sujet de la page). */
+export const appel = (c, { sujet = '', id = 'appel', page = 'accueil', image = 'grok/appel-ardoise' } = {}) => html`<section class="appel" id="${id}">
+  ${c.media({ nom: image, alt: '', classe: 'appel-fond', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
   <div class="conteneur appel-contenu">
-    <svg class="appel-rangs" viewBox="0 0 240 60" aria-hidden="true" data-effet="rangs-ardoise" data-rangs-appel><g><rect x="0" y="40" width="38" height="20" rx="2"/><rect x="40" y="40" width="38" height="20" rx="2"/><rect x="80" y="40" width="38" height="20" rx="2"/><rect x="120" y="40" width="38" height="20" rx="2"/><rect x="160" y="40" width="38" height="20" rx="2"/><rect x="200" y="40" width="38" height="20" rx="2"/></g><g><rect x="20" y="22" width="38" height="20" rx="2"/><rect x="60" y="22" width="38" height="20" rx="2"/><rect x="100" y="22" width="38" height="20" rx="2"/><rect x="140" y="22" width="38" height="20" rx="2"/><rect x="180" y="22" width="38" height="20" rx="2"/></g><g><rect x="40" y="4" width="38" height="20" rx="2"/><rect x="80" y="4" width="38" height="20" rx="2"/><rect x="120" y="4" width="38" height="20" rx="2"/><rect x="160" y="4" width="38" height="20" rx="2"/></g><rect class="appel-faitage" x="38" y="0" width="164" height="3" rx="1.5"/></svg>
-    <h2 data-anime="lignes">${c.t('appel.titre')}</h2>
-    <p data-anime>${c.t('appel.texte')}</p>
+    <h2 data-anime="lignes">${c.t(`appel.${page}.titre`)}</h2>
+    <p data-anime>${c.t(`appel.${page}.texte`)}</p>
     <p class="appel-actions" data-anime>
       ${c.lien('devis', { params: sujet ? `sujet=${sujet}` : '', classe: 'bouton', texte: c.t('appel.action'), attrs: 'data-survol="magnetique"' })}
       ${c.lien('accueil', { ancre: 'metiers', classe: 'bouton bouton--clair', texte: c.t('appel.secondaire') })}
     </p>
   </div>
 </section>`;
+
+/* Nuancier sur la vraie photo de façade : deux calques teintés (murs, volets) découpés par des masques calculés
+   sur l'image (outils/masques.py), en mode multiplication. Figure au ratio exact de l'image (3:2) : aucun recadrage,
+   les masques tombent juste. Sans JavaScript : la photo d'origine. */
+export const nuancierPhoto = (c, { id = 'nuancier', rouleau = false } = {}) => {
+  const nom = 'grok/accueil-facade';
+  const ws = [640, 1280, 1920];
+  return html`<div class="nf" id="${id}" data-nuancier>
+  <div class="nf-cadre${rouleau ? ' rouleau-cadre' : ''}"${rouleau ? brut(' data-effet="coup-de-rouleau"') : ''}>
+    <figure class="media nf-photo${rouleau ? ' rouleau-media' : ''}" data-grok style="--cadrage:50% 50%">
+      <img src="/assets/images/${nom}-1280.webp" srcset="${ws.map((w) => `/assets/images/${nom}-${w}.webp ${w}w`).join(', ')}" sizes="(max-width: 760px) 100vw, 56vw" alt="${c.s('nuancier.alt')}" width="1920" height="1280" loading="lazy" decoding="async">
+      <span class="nf-calque nf-calque--mur" aria-hidden="true"></span>
+      <span class="nf-calque nf-calque--volet" aria-hidden="true"></span>
+      <figcaption class="mention-ia">${c.t('commun.mentionIa')}</figcaption>
+    </figure>
+    ${rouleau ? brut('<svg class="rouleau" viewBox="0 0 100 260" aria-hidden="true" data-audit-ignorer><rect x="28" y="6" width="44" height="150" rx="22" fill="#F4F3EF" stroke="#1F2830" stroke-width="4"/><path d="M36 30v102M50 22v118M64 30v102" stroke="#C9D0D4" stroke-width="3" stroke-linecap="round"/><path d="M50 156v22h28v58" fill="none" stroke="#1F2830" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="68" y="196" width="20" height="62" rx="8" fill="#F26B30"/></svg>') : ''}
+  </div>
+  <div class="nf-choix">
+    <fieldset class="teintes" data-teintes="mur">
+      <legend>${c.t('nuancier.murs')}</legend>
+      <button type="button" class="teinte" style="--t:#F4F3EF" data-teinte="" aria-pressed="true"><span class="teinte-pastille" aria-hidden="true"></span>${c.t('nuancier.origine')}</button>
+      ${c.donnees.facades.murs.slice(1).map((m) => html`<button type="button" class="teinte" style="--t:${m.c}" data-teinte="${m.c}" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>${m.nom}</button>`)}
+    </fieldset>
+    <fieldset class="teintes" data-teintes="volet">
+      <legend>${c.t('nuancier.volets')}</legend>
+      <button type="button" class="teinte" style="--t:#BFC5C7" data-teinte="" aria-pressed="true"><span class="teinte-pastille" aria-hidden="true"></span>${c.t('nuancier.origine')}</button>
+      ${c.donnees.facades.volets.map((m) => html`<button type="button" class="teinte" style="--t:${m.c}" data-teinte="${m.c}" aria-pressed="false"><span class="teinte-pastille" aria-hidden="true"></span>${m.nom}</button>`)}
+    </fieldset>
+    <p class="note nf-note">${c.t('nuancier.note')}</p>
+  </div>
+</div>`;
+};
 
 /* Questions fréquentes : liste dépliable, à côté d'une image. */
 export const faq = (c, { titre, liste, image, alt = '', id = 'faq' }) => html`<section class="faq conteneur" id="${id}">

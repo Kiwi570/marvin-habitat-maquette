@@ -66,5 +66,5 @@ export default (c) => html`
 
 ${faq(c, { titre: c.t('toiture.faq.titre'), liste: c.donnees.toiture.faq, image: 'grok/toiture-gouttiere', alt: '' })}
 
-${appel(c, { sujet: 'toiture' })}
+${appel(c, { sujet: 'toiture', page: 'toiture' })}
 `;

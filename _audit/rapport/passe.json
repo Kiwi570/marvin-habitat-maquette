@@ -1,15 +1,14 @@
 {
- "id": "20261203-154110-complet-cible-partiel",
- "date": "2026-12-03T15:43:02.791Z",
- "niveau": "complet",
- "pages": "/devis,/toiture",
+ "id": "20261203-180049-standard-cible-partiel",
+ "date": "2026-12-03T18:00:49.978Z",
+ "niveau": "standard",
+ "pages": "/",
  "etapes": [
-  "fichiers",
-  "mesures"
+  "fichiers"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 2,
+ "aRegarder": 0,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

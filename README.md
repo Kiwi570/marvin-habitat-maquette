@@ -3,15 +3,15 @@
 Maquette de site pour **Marvin Habitat** (Marvin Adam, entrepreneur individuel, Rennes) : couverture, zinguerie, façades, peinture, entretien et petits travaux.
 Adresse prévue : https://marvin-habitat-maquette.vercel.app
 
-## Ce que contient la v1
+## Ce que contient la v2 (voir CHANGELOG.md)
 
 | Page | Adresse | Contenu |
 |---|---|---|
-| Accueil | `/` | Ouverture plein cadre, trois métiers, « Le toit, rang par rang », démoussage en plein écran, façades au coup de rouleau, petits travaux, plan de Rennes, déroulé d'une demande, appel au devis |
+| Accueil | `/` | Ouverture plein cadre avec reflet sur le toit, trois métiers, « Posez le toit, rang par rang » (photo d'ardoises et dernière ardoise à glisser), démoussage en plein écran, façades au coup de rouleau avec nuancier sur photo, petits travaux en photos, Rennes et déroulé d'une demande, appel au devis |
 | Toiture et zinguerie | `/toiture` | Réparation, nettoyage et démoussage, gouttières, rénovation, signes qui doivent alerter, FAQ |
-| Façades et peinture | `/facades` | Ravalement, peinture extérieure et intérieure, finitions, nuancier sur une façade dessinée, FAQ |
+| Façades et peinture | `/facades` | Ravalement, peinture extérieure et intérieure, finitions, nuancier sur la photo d'une façade (murs et volets), FAQ |
 | Entretien et petits travaux | `/entretien` | Jardin, nettoyage de bâtiments, homme toutes mains, ferraille et palettes |
-| Devis et contact | `/devis` | Formulaire en cinq étapes (simulé), carte de l'entreprise |
+| Devis et contact | `/devis` | Formulaire en quatre étapes (simulé), carte de l'entreprise |
 | Page introuvable | `/404` | « Cette page a glissé du toit. » |
 
 Site statique (HTML, CSS, JavaScript), généré depuis `donnees/` et `source/` par `node outils/generer.mjs`. Ne jamais modifier les pages `.html` à la main.

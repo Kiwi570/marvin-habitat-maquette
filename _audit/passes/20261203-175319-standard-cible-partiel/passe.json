@@ -1,0 +1,16 @@
+{
+ "id": "20261203-175319-standard-cible-partiel",
+ "date": "2026-12-03T17:53:49.637Z",
+ "niveau": "standard",
+ "pages": "/",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

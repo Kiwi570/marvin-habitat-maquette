@@ -87,9 +87,12 @@
     },
     "rangs": {
       "surtitre": "La toiture",
-      "titre": "Le toit, rang par rang",
-      "texte": "Une toiture se pose du bas vers le haut : chaque rang recouvre le précédent. On la répare et on l'entretient avec la même logique.",
-      "dessin": "Dessin d'une toiture d'ardoises qui se pose rang par rang",
+      "titre": "Posez le toit, rang par rang",
+      "texte": "Une toiture se pose du bas vers le haut : chaque rang recouvre le précédent. Faites défiler pour poser les rangs, puis glissez la dernière ardoise à sa place.",
+      "dessin": "Toit d'ardoises qui se pose rang par rang sur ses liteaux",
+      "piece": "Poser la dernière ardoise",
+      "aide": "Glissez l'ardoise dans le trou, ou touchez-la.",
+      "fini": "Le toit est fermé : il ne reste plus qu'à l'entretenir.",
       "lien": "Tout sur la toiture"
     },
     "demoussage": {
@@ -102,7 +105,7 @@
     "facades": {
       "surtitre": "Façades et peinture",
       "titre": "Des murs qui retrouvent leur couleur",
-      "texte": "On prépare les supports, puis on peint : la façade comme les pièces de la maison.",
+      "texte": "On prépare les supports, puis on peint. Essayez une teinte sur cette façade : murs et volets.",
       "l1": "Ravalement de façades",
       "l2": "Peinture extérieure",
       "l3": "Peinture intérieure",
@@ -124,17 +127,28 @@
       "rocade": "Rocade",
       "vilaine": "La Vilaine",
       "rennes": "Rennes",
-      "action": "Indiquer ma commune"
-    },
-    "etapes": {
-      "surtitre": "Comment se passe une demande",
-      "titre": "Quatre étapes, du premier message au chantier",
-      "texte": "Une demande simple, sans engagement de votre part tant que le devis n'est pas accepté."
+      "action": "Indiquer ma commune",
+      "etapesTitre": "Une demande en quatre étapes",
+      "etapesTexte": "Sans engagement de votre part tant que le devis n'est pas accepté."
     }
   },
   "appel": {
-    "titre": "Un toit qui fuit, une façade à reprendre ?",
-    "texte": "Décrivez vos travaux en quelques étapes : type de chantier, commune, photos si vous en avez.",
+    "accueil": {
+      "titre": "Un toit qui fuit, une façade à reprendre ?",
+      "texte": "Décrivez vos travaux en quelques étapes : type de chantier, commune, photos si vous en avez."
+    },
+    "toiture": {
+      "titre": "Une ardoise a glissé ? Une tache au plafond ?",
+      "texte": "Dites ce que vous voyez, dehors comme dedans : Marvin vous recontacte pour en parler."
+    },
+    "facades": {
+      "titre": "Une façade à rafraîchir, des pièces à repeindre ?",
+      "texte": "Décrivez les murs, les volets ou les pièces : Marvin vous recontacte pour en parler."
+    },
+    "entretien": {
+      "titre": "Des petits travaux qui attendent ?",
+      "texte": "Une haie, un hall, une étagère, un tas de palettes : une seule demande suffit."
+    },
     "action": "Demander un devis",
     "secondaire": "Revoir les métiers"
   },
@@ -190,11 +204,7 @@
     "nuancier": {
       "surtitre": "Pour se projeter",
       "titre": "Essayez une teinte",
-      "texte": "Choisissez une couleur de mur et une couleur de volets sur la façade dessinée.",
-      "murs": "Couleur des murs",
-      "volets": "Couleur des volets",
-      "note": "Aperçu illustratif : les teintes réelles se choisissent sur nuancier, avec vous, et selon les règles de votre commune.",
-      "dessin": "Façade dessinée qui change de couleur",
+      "texte": "Choisissez une couleur de mur et une couleur de volets : la façade change sous vos yeux.",
       "action": "Demander un devis peinture"
     },
     "faq": {
@@ -258,8 +268,8 @@
       "peintureT": "Murs, plafonds, finitions.",
       "entretien": "Entretien, petits travaux",
       "entretienT": "Jardin, nettoyage, ferraille.",
-      "e2": "Le logement",
-      "q2": "Où et pour quand ?",
+      "e2": "Le chantier",
+      "q2": "Où, quand et quoi ?",
       "commune": "Commune",
       "communeAide": "Par exemple : Rennes, Cesson-Sévigné, Pacé…",
       "type": "Type de bâtiment",
@@ -271,8 +281,6 @@
       "d1": "Dès que possible",
       "d2": "Dans les trois mois",
       "d3": "Plus tard",
-      "e3": "Description",
-      "q3": "Décrivez la situation",
       "message": "Votre message",
       "messageAide": "Ce que vous voyez, depuis quand, la taille approximative.",
       "photos": "Photos (facultatif)",
@@ -284,7 +292,7 @@
       "email": "E-mail",
       "tel": "Téléphone",
       "accord": "J'accepte que ces informations servent uniquement à répondre à ma demande.",
-      "rgpd": "Vos données servent uniquement à traiter votre demande. Politique de confidentialité : à compléter.",
+      "rgpd": "Vos données servent uniquement à traiter votre demande.",
       "obligatoire": "Les champs marqués d'un astérisque sont obligatoires.",
       "e5": "Récapitulatif",
       "q5": "Tout est juste ?",
@@ -305,5 +313,13 @@
     "retour": "Revenir à l'accueil",
     "devis": "Demander un devis",
     "alt": "Une ardoise tombée sur la pelouse"
+  },
+  "nuancier": {
+    "titre": "Essayez une teinte",
+    "murs": "Murs",
+    "volets": "Volets",
+    "origine": "D'origine",
+    "note": "Aperçu illustratif sur une illustration générée : les teintes réelles se choisissent sur nuancier, avec vous, et selon les règles de votre commune.",
+    "alt": "Façade blanche aux volets gris, dont on peut changer les couleurs"
   }
 }
