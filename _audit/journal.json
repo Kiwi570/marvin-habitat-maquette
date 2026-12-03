@@ -1,0 +1,96 @@
+{
+  "projet": "marvin-habitat-maquette",
+  "client": "Marvin Habitat",
+  "siteActuel": "",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "toiture",
+        "facades",
+        "entretien",
+        "devis",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "analyse, bibliothèque et questions",
+          "budget": 20,
+          "debut": "2026-12-03T15:31:00+01:00",
+          "fin": "2026-12-03T15:39:00+01:00"
+        },
+        {
+          "etape": "plans et document Grok",
+          "budget": 10,
+          "debut": "2026-12-03T15:39:00+01:00",
+          "fin": "2026-12-03T15:42:00+01:00"
+        },
+        {
+          "etape": "construction : accueil et pages (images Grok reçues pendant la construction)",
+          "budget": 80,
+          "debut": "2026-12-03T15:42:00+01:00",
+          "fin": "2026-12-03T16:00:00+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films",
+          "budget": 5,
+          "debut": "2026-12-03T15:58:00+01:00",
+          "fin": "2026-12-03T16:01:00+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-03T16:01:00+01:00",
+          "fin": "2026-12-03T16:42:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-03T16:42:00+01:00",
+          "fin": "2026-12-03T16:43:24+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "réponses aux questions",
+          "debut": "2026-12-03T15:39:00+01:00",
+          "fin": "2026-12-03T15:39:30+01:00"
+        },
+        {
+          "pour": "images Grok (reçues pendant la construction)",
+          "debut": "2026-12-03T15:42:00+01:00",
+          "fin": "2026-12-03T15:46:00+01:00"
+        },
+        {
+          "pour": "réponse à l'aperçu (pendant l'audit)",
+          "debut": "2026-12-03T16:02:00+01:00",
+          "fin": "2026-12-03T16:03:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [
+        "formulaire-par-etapes"
+      ],
+      "audit": {
+        "niveau": "standard + passe des formats (complet mesures, ecran)",
+        "echecsPremierPassage": 29,
+        "relances": 4,
+        "corrections": [
+          "images de partage générées",
+          "premier écran 320×568 (intro masquée sur petits écrans bas)",
+          "bouton principal de la page Devis dans le premier écran",
+          "zones tactiles du pied de page",
+          "contrastes (mots du démoussage sur fond ardoise, numéros des prestations pleins, bandeau évidé ignoré)",
+          "bande orange du voile retirée (bords de l'écran)",
+          "noms des étapes du formulaire masqués en colonne étroite",
+          "introduction de la page Toiture masquée sur écran bas"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "Pas de site actuel : relevé fait sur la fiche Pappers. AM 64 / ERG 64 écartée (établissements fermés, autre dirigeant)."
+    }
+  ]
+}

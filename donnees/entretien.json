@@ -1,0 +1,6 @@
+[
+ { "id": "jardin", "image": "grok/metier-entretien", "titre": "Petits travaux de jardinage", "texte": "Taille de haies, tonte, désherbage des allées, ramassage des feuilles.", "sujet": "entretien" },
+ { "id": "nettoyage", "image": "grok/entretien-nettoyage", "titre": "Nettoyage courant des bâtiments", "texte": "Halls, escaliers et parties communes, locaux : un entretien régulier ou ponctuel.", "sujet": "entretien" },
+ { "id": "bricolage", "image": "grok/entretien-bricolage", "titre": "Homme toutes mains", "texte": "Les petits travaux qu'on repousse : fixer, ajuster, remplacer, remettre en état.", "sujet": "entretien" },
+ { "id": "ferraille", "image": "grok/entretien-debarras", "titre": "Ferraille et palettes", "texte": "Récupération de ferraille et de palettes en bois : on vous en débarrasse.", "sujet": "entretien" }
+]

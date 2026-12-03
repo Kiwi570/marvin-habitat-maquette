@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "Marvin Habitat",
+  "legalName": "ADAM Marvin (entrepreneur individuel)",
+  "url": "https://marvin-habitat-maquette.vercel.app/",
+  "taxID": "849217872",
+  "address": { "@type": "PostalAddress", "addressLocality": "Rennes", "postalCode": "35000", "addressRegion": "Ille-et-Vilaine", "addressCountry": "FR" },
+  "description": "Couverture, rénovation, réparation et entretien de toitures, nettoyage et démoussage, pose de gouttières, peinture intérieure et extérieure, ravalement de façades et finitions, petits travaux d'entretien."
+}

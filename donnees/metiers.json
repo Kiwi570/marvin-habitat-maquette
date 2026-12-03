@@ -1,0 +1,5 @@
+[
+ { "cle": "toiture", "image": "grok/metier-toiture", "cadrage": "50% 50%", "titre": "Toiture et zinguerie", "texte": "Couverture, réparation, rénovation, entretien, nettoyage, démoussage et gouttières.", "lien": "Voir la toiture" },
+ { "cle": "facades", "image": "grok/metier-facades", "cadrage": "50% 50%", "titre": "Façades et peinture", "texte": "Ravalement, peinture extérieure et intérieure, finitions du bâtiment.", "lien": "Voir les façades" },
+ { "cle": "entretien", "image": "grok/metier-entretien", "cadrage": "50% 50%", "titre": "Entretien et petits travaux", "texte": "Jardin, nettoyage de bâtiments, petits travaux, ferraille et palettes.", "lien": "Voir l'entretien" }
+]

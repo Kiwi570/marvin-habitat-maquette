@@ -1,0 +1,6 @@
+[
+ { "id": "reparer", "titre": "Réparer", "texte": "Une ardoise ou une tuile qui a glissé, un faîtage qui bouge, une tache au plafond après la pluie : on remplace ce qui doit l'être, sans refaire tout le toit." },
+ { "id": "nettoyer", "titre": "Nettoyer et démousser", "texte": "La mousse garde l'humidité contre la couverture. Un nettoyage et un démoussage réguliers aident le toit à durer." },
+ { "id": "gouttieres", "titre": "Poser les gouttières", "texte": "Des gouttières bien posées recueillent l'eau du toit et l'éloignent des murs." },
+ { "id": "renover", "titre": "Rénover", "texte": "Quand la couverture a fait son temps, on la rénove, rang après rang." }
+]

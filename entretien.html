@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entretien et petits travaux à Rennes : Marvin Habitat</title>
+<meta name="description" content="Petits travaux de jardinage, nettoyage de bâtiments, homme toutes mains, récupération de ferraille et de palettes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://marvin-habitat-maquette.vercel.app/entretien">
+<style>:root{--fond:#F4F3EF;--texte:#1F2830;--voile-fond:#1F2830;--ouverture-fond:#1F2830;--menu-fond:#F4F3EF}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F4F3EF">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marvin Habitat">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Entretien et petits travaux à Rennes : Marvin Habitat">
+<meta property="og:description" content="Petits travaux de jardinage, nettoyage de bâtiments, homme toutes mains, récupération de ferraille et de palettes.">
+<meta property="og:url" content="https://marvin-habitat-maquette.vercel.app/entretien">
+<meta property="og:image" content="https://marvin-habitat-maquette.vercel.app/assets/partage/entretien-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Entretien et petits travaux : jardin entretenu">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Marvin Habitat","legalName":"ADAM Marvin (entrepreneur individuel)","url":"https://marvin-habitat-maquette.vercel.app/","taxID":"849217872","address":{"@type":"PostalAddress","addressLocality":"Rennes","postalCode":"35000","addressRegion":"Ille-et-Vilaine","addressCountry":"FR"},"description":"Couverture, rénovation, réparation et entretien de toitures, nettoyage et démoussage, pose de gouttières, peinture intérieure et extérieure, ravalement de façades et finitions, petits travaux d'entretien."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Entretien</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-rangs" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g class="ouv-rang"><rect x="-147" y="508" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="-141" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="3" y="508" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="9" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="153" y="508" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="159" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="303" y="508" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="309" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="453" y="508" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="459" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="603" y="508" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="609" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="753" y="508" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="759" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="903" y="508" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="909" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1053" y="508" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1059" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1203" y="508" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="1209" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1353" y="508" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1359" y="512" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1503" y="508" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="1509" y="512" width="132" height="3" rx="1.5" fill="#55636F"/></g><g class="ouv-rang"><rect x="-72" y="446" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="-66" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="78" y="446" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="84" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="228" y="446" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="234" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="378" y="446" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="384" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="528" y="446" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="534" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="678" y="446" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="684" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="828" y="446" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="834" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="978" y="446" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="984" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1128" y="446" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1134" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1278" y="446" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1284" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1428" y="446" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1434" y="450" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1578" y="446" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1584" y="450" width="132" height="3" rx="1.5" fill="#55636F"/></g><g class="ouv-rang"><rect x="-147" y="384" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="-141" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="3" y="384" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="9" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="153" y="384" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="159" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="303" y="384" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="309" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="453" y="384" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="459" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="603" y="384" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="609" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="753" y="384" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="759" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="903" y="384" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="909" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1053" y="384" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1059" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1203" y="384" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="1209" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1353" y="384" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="1359" y="388" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1503" y="384" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1509" y="388" width="132" height="3" rx="1.5" fill="#55636F"/></g><g class="ouv-rang"><rect x="-72" y="322" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="-66" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="78" y="322" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="84" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="228" y="322" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="234" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="378" y="322" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="384" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="528" y="322" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="534" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="678" y="322" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="684" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="828" y="322" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="834" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="978" y="322" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="984" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1128" y="322" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1134" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1278" y="322" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1284" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1428" y="322" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1434" y="326" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1578" y="322" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1584" y="326" width="132" height="3" rx="1.5" fill="#55636F"/></g><g class="ouv-rang"><rect x="-147" y="260" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="-141" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="3" y="260" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="9" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="153" y="260" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="159" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="303" y="260" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="309" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="453" y="260" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="459" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="603" y="260" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="609" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="753" y="260" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="759" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="903" y="260" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="909" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1053" y="260" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="1059" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1203" y="260" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1209" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1353" y="260" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1359" y="264" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1503" y="260" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1509" y="264" width="132" height="3" rx="1.5" fill="#55636F"/></g><g class="ouv-rang"><rect x="-72" y="198" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="-66" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="78" y="198" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="84" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="228" y="198" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="234" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="378" y="198" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="384" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="528" y="198" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="534" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="678" y="198" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="684" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="828" y="198" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="834" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="978" y="198" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="984" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1128" y="198" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1134" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1278" y="198" width="144" height="132" rx="5" fill="#34414D" stroke="#161D23" stroke-width="2"/><rect x="1284" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1428" y="198" width="144" height="132" rx="5" fill="#2A3540" stroke="#161D23" stroke-width="2"/><rect x="1434" y="202" width="132" height="3" rx="1.5" fill="#55636F"/><rect x="1578" y="198" width="144" height="132" rx="5" fill="#2E3A45" stroke="#161D23" stroke-width="2"/><rect x="1584" y="202" width="132" height="3" rx="1.5" fill="#55636F"/></g><rect class="ouverture-faitage" x="0" y="192" width="1440" height="7" fill="#F26B30"/></svg>
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Marvin Habitat</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Toiture · Façades · Entretien</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span class="entete-nom">Marvin <b>Habitat</b></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/toiture" data-libelle="Toiture">Toiture</a></li><li><a href="/facades" data-libelle="Façades">Façades</a></li><li><a href="/entretien" data-libelle="Entretien" aria-current="page">Entretien</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/toiture" class="menu-lien" data-libelle="Toiture">Toiture</a></li><li style="--i:2"><a href="/facades" class="menu-lien" data-libelle="Façades">Façades</a></li><li style="--i:3"><a href="/entretien" class="menu-lien" data-libelle="Entretien" aria-current="page">Entretien</a></li><li style="--i:4"><a href="/devis" class="menu-lien" data-libelle="Devis">Devis</a></li></ul>
+  <p class="menu-pied"><a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a><span>Basé à Rennes (35)</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv--mots" id="debut">
+  <div class="conteneur ouv-mots-grille">
+    <div class="ouv-texte">
+      <p class="surtitre" data-anime="gsap">Entretien et petits travaux</p>
+      <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">Les petits travaux,</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>aussi</em>.</span></span></h1>
+      <p class="ouv-intro masque-ecran-tres-bas" data-anime="gsap">Jardin, nettoyage de bâtiments, petits travaux, ferraille et palettes : ce qu&#39;on repousse souvent, fait par quelqu&#39;un qui connaît la maison.</p>
+      <p class="ouv-actions" data-anime="gsap"><a href="/devis?sujet=entretien" class="bouton" data-libelle="Devis" data-action-principale data-survol="magnetique">Demander un devis</a></p>
+      <p class="ouv-info" data-anime="gsap" data-info-cle><span class="pastille" aria-hidden="true"></span>Basé à Rennes (35)</p>
+    </div>
+    <figure class="media ouv-photo ouv-photo--carte" data-grok data-iris-centre style="--cadrage:56% 48%">
+  <picture>
+    <img src="/assets/images/grok/entretien-ouverture-1600.webp" srcset="/assets/images/grok/entretien-ouverture-1024.webp 1024w, /assets/images/grok/entretien-ouverture-1168.webp 1168w, /assets/images/grok/entretien-ouverture-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 38vw" alt="Jardin entretenu derrière une maison au toit d&#39;ardoise" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+  <div class="mots" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
+    <p data-fx-rangee>Jardin · Nettoyage · Petits travaux · Jardin · Nettoyage · Petits travaux · Jardin · Nettoyage · Petits travaux ·</p>
+    <p data-fx-rangee data-sens="-1">Ferraille · Palettes · Entretien · Ferraille · Palettes · Entretien · Ferraille · Palettes · Entretien ·</p>
+  </div>
+</section>
+<section class="maison" id="maison">
+  <div class="conteneur maison-grille">
+    <div class="maison-texte">
+      <p class="surtitre" data-anime>Toute la maison</p>
+      <h2 data-anime="lignes">Du toit au jardin, le même artisan</h2>
+      <p data-anime>Une gouttière à nettoyer, une haie à tailler, une façade à repeindre : une seule demande suffit.</p>
+      <ul class="maison-liens" data-anime="cascade">
+        <li><a href="/toiture" data-libelle="Toiture">Le toit</a></li>
+        <li><a href="/facades" data-libelle="Façades">Les murs</a></li>
+        <li><a href="#services">Les abords</a></li>
+      </ul>
+    </div>
+    <div class="maison-dessin" data-fx="trace" data-visuel>
+      <svg viewBox="0 0 520 400" role="img" aria-label="Maison dessinée : le toit, les murs et les abords">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path data-fx-trait d="M70 170 L260 50 L450 170" stroke="#F26B30" stroke-width="6"/>
+          <path data-fx-trait d="M100 170 V330 H420 V170" stroke="#F4F3EF" stroke-width="4"/>
+          <path data-fx-trait d="M150 210 h50 v50 h-50 Z M320 210 h50 v50 h-50 Z M235 250 h50 v80" stroke="#C9D0D4" stroke-width="3"/>
+          <path data-fx-trait d="M20 330 H500" stroke="#9AA6AE" stroke-width="3"/>
+          <path data-fx-trait d="M455 330 c0-30 10-55 25-55 s25 25 25 55" stroke="#7FA79A" stroke-width="3"/>
+          <path data-fx-trait d="M30 330 c0-22 8-40 20-40 s20 18 20 40" stroke="#7FA79A" stroke-width="3"/>
+        </g>
+        <text x="260" y="32" text-anchor="middle" class="maison-etiquette">Le toit</text>
+        <text x="270" y="196" class="maison-etiquette">Les murs</text>
+        <text x="380" y="372" class="maison-etiquette">Les abords</text>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="services conteneur" id="services">
+  <div class="tete-section">
+    <p class="surtitre" data-anime>Quatre services</p>
+    <h2 data-anime="lignes">Ce qu&#39;on peut faire pour vous</h2>
+  </div>
+  <div class="services-grille services-grille--quatre">
+    <article class="service" id="jardin">
+      <figure class="media service-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:38% 50%">
+  <picture>
+    <img src="/assets/images/grok/metier-entretien-1600.webp" srcset="/assets/images/grok/metier-entretien-1024.webp 1024w, /assets/images/grok/metier-entretien-1168.webp 1168w, /assets/images/grok/metier-entretien-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 25vw" alt="Haie fraîchement taillée le long d&#39;une allée" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h3 data-anime>Petits travaux de jardinage</h3>
+      <p data-anime>Taille de haies, tonte, désherbage des allées, ramassage des feuilles.</p>
+      <a href="/devis?sujet=entretien" class="lien-fleche" data-libelle="Devis">Demander un devis</a>
+    </article><article class="service" id="nettoyage">
+      <figure class="media service-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 48%">
+  <picture>
+    <img src="/assets/images/grok/entretien-nettoyage-800.webp" srcset="/assets/images/grok/entretien-nettoyage-640.webp 640w, /assets/images/grok/entretien-nettoyage-800.webp 800w" sizes="(max-width: 760px) 100vw, 25vw" alt="Hall d&#39;immeuble propre, sol fraîchement lavé" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h3 data-anime>Nettoyage courant des bâtiments</h3>
+      <p data-anime>Halls, escaliers et parties communes, locaux : un entretien régulier ou ponctuel.</p>
+      <a href="/devis?sujet=entretien" class="lien-fleche" data-libelle="Devis">Demander un devis</a>
+    </article><article class="service" id="bricolage">
+      <figure class="media service-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 52%">
+  <picture>
+    <img src="/assets/images/grok/entretien-bricolage-800.webp" srcset="/assets/images/grok/entretien-bricolage-640.webp 640w, /assets/images/grok/entretien-bricolage-800.webp 800w" sizes="(max-width: 760px) 100vw, 25vw" alt="Sac à outils à côté d&#39;une étagère posée" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h3 data-anime>Homme toutes mains</h3>
+      <p data-anime>Les petits travaux qu&#39;on repousse : fixer, ajuster, remplacer, remettre en état.</p>
+      <a href="/devis?sujet=entretien" class="lien-fleche" data-libelle="Devis">Demander un devis</a>
+    </article><article class="service" id="ferraille">
+      <figure class="media service-media" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 42%">
+  <picture>
+    <img src="/assets/images/grok/entretien-debarras-800.webp" srcset="/assets/images/grok/entretien-debarras-640.webp 640w, /assets/images/grok/entretien-debarras-800.webp 800w" sizes="(max-width: 760px) 100vw, 25vw" alt="Palettes en bois et ferraille triées dans une cour" width="800" height="600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h3 data-anime>Ferraille et palettes</h3>
+      <p data-anime>Récupération de ferraille et de palettes en bois : on vous en débarrasse.</p>
+      <a href="/devis?sujet=entretien" class="lien-fleche" data-libelle="Devis">Demander un devis</a>
+    </article>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/appel-ardoise-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/appel-ardoise-1280.webp" srcset="/assets/images/grok/appel-ardoise-640.webp 640w, /assets/images/grok/appel-ardoise-1280.webp 1280w, /assets/images/grok/appel-ardoise-1920.webp 1920w, /assets/images/grok/appel-ardoise-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur appel-contenu">
+    <svg class="appel-rangs" viewBox="0 0 240 60" aria-hidden="true" data-effet="rangs-ardoise" data-rangs-appel><g><rect x="0" y="40" width="38" height="20" rx="2"/><rect x="40" y="40" width="38" height="20" rx="2"/><rect x="80" y="40" width="38" height="20" rx="2"/><rect x="120" y="40" width="38" height="20" rx="2"/><rect x="160" y="40" width="38" height="20" rx="2"/><rect x="200" y="40" width="38" height="20" rx="2"/></g><g><rect x="20" y="22" width="38" height="20" rx="2"/><rect x="60" y="22" width="38" height="20" rx="2"/><rect x="100" y="22" width="38" height="20" rx="2"/><rect x="140" y="22" width="38" height="20" rx="2"/><rect x="180" y="22" width="38" height="20" rx="2"/></g><g><rect x="40" y="4" width="38" height="20" rx="2"/><rect x="80" y="4" width="38" height="20" rx="2"/><rect x="120" y="4" width="38" height="20" rx="2"/><rect x="160" y="4" width="38" height="20" rx="2"/></g><rect class="appel-faitage" x="38" y="0" width="164" height="3" rx="1.5"/></svg>
+    <h2 data-anime="lignes">Un toit qui fuit, une façade à reprendre ?</h2>
+    <p data-anime>Décrivez vos travaux en quelques étapes : type de chantier, commune, photos si vous en avez.</p>
+    <p class="appel-actions" data-anime>
+      <a href="/devis?sujet=entretien" class="bouton" data-libelle="Devis" data-survol="magnetique">Demander un devis</a>
+      <a href="/#metiers" class="bouton bouton--clair" data-libelle="Accueil">Revoir les métiers</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="44" height="44"><strong>Marvin Habitat</strong></p>
+      <p>Couverture, zinguerie, façades, peinture et entretien, à Rennes.</p>
+      <p>Basé à Rennes (35)</p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/toiture" data-libelle="Toiture">Toiture</a></li><li><a href="/facades" data-libelle="Façades">Façades</a></li><li><a href="/entretien" data-libelle="Entretien" aria-current="page">Entretien</a></li><li><a href="/devis" data-libelle="Devis">Devis</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>L&#39;entreprise</strong></p>
+      <p>Entreprise individuelle · SIREN 849 217 872 · RCS Rennes</p>
+      <p class="pied-legal">Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>
+      <ul><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : formulaires simulés, illustrations générées.</p><p>© Marvin Habitat</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/#metiers" data-libelle="Accueil">Les métiers</a>
+  <a class="bouton" href="/devis" data-libelle="Devis">Demander un devis</a>
+</div>
+</body>
+</html>

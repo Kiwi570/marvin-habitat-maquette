@@ -1,0 +1,1721 @@
+{
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Maison au toit d'ardoise après la pluie, le ciel s'éclaircit",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "eceedfd6e1e7ee55",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "53% 64%"
+    },
+    "cadrage": "52% 69%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-2560.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 39902,
+      "grok/accueil-ouverture-1280.webp": 130244,
+      "grok/accueil-ouverture-1920.webp": 217918,
+      "grok/accueil-ouverture-2560.webp": 298934,
+      "grok/accueil-ouverture-mobile-640.webp": 108948,
+      "grok/accueil-ouverture-mobile-1080.webp": 242776
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Maison au toit d'ardoise après la pluie, le ciel s'éclaircit\", cadrage: '52% 69%', cadrageMobile: '53% 64%', sizes: '100vw' })"
+  },
+  "grok/metier-toiture": {
+    "nom": "grok/metier-toiture",
+    "source": "recu/grok/metier-toiture.jpg",
+    "role": "galerie",
+    "alt": "Main gantée qui pose une ardoise sur un rang neuf",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "be8484df30cf0b74",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "38% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 26,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/metier-toiture-1024.webp",
+      "grok/metier-toiture-1168.webp",
+      "grok/metier-toiture-1600.webp"
+    ],
+    "poids": {
+      "grok/metier-toiture-1024.webp": 229700,
+      "grok/metier-toiture-1168.webp": 271496,
+      "grok/metier-toiture-1600.webp": 295430
+    },
+    "media": "c.media({ nom: 'grok/metier-toiture', alt: \"Main gantée qui pose une ardoise sur un rang neuf\", cadrage: '38% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-facades": {
+    "nom": "grok/metier-facades",
+    "source": "recu/grok/metier-facades.jpg",
+    "role": "galerie",
+    "alt": "Façade enduite repeinte au rouleau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b6ac7b2e460320f4",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "19% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 72.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/metier-facades-1024.webp",
+      "grok/metier-facades-1168.webp",
+      "grok/metier-facades-1600.webp"
+    ],
+    "poids": {
+      "grok/metier-facades-1024.webp": 220942,
+      "grok/metier-facades-1168.webp": 264352,
+      "grok/metier-facades-1600.webp": 303316
+    },
+    "media": "c.media({ nom: 'grok/metier-facades', alt: \"Façade enduite repeinte au rouleau\", cadrage: '19% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/metier-entretien": {
+    "nom": "grok/metier-entretien",
+    "source": "recu/grok/metier-entretien.jpg",
+    "role": "galerie",
+    "alt": "Haie fraîchement taillée le long d'une allée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7313e4646cc2a262",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "38% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/metier-entretien-1024.webp",
+      "grok/metier-entretien-1168.webp",
+      "grok/metier-entretien-1600.webp"
+    ],
+    "poids": {
+      "grok/metier-entretien-1024.webp": 272248,
+      "grok/metier-entretien-1168.webp": 271870,
+      "grok/metier-entretien-1600.webp": 310468
+    },
+    "media": "c.media({ nom: 'grok/metier-entretien', alt: \"Haie fraîchement taillée le long d'une allée\", cadrage: '38% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/demoussage": {
+    "nom": "grok/demoussage",
+    "source": "recu/grok/demoussage.jpg",
+    "role": "section-fond",
+    "alt": "Toit d'ardoise propre qui brille après la pluie",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "542e7d96bce937df",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 57%"
+    },
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/demoussage-640.webp",
+      "grok/demoussage-1280.webp",
+      "grok/demoussage-1920.webp",
+      "grok/demoussage-2560.webp",
+      "grok/demoussage-mobile-640.webp",
+      "grok/demoussage-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/demoussage-640.webp": 30898,
+      "grok/demoussage-1280.webp": 96928,
+      "grok/demoussage-1920.webp": 161968,
+      "grok/demoussage-2560.webp": 224368,
+      "grok/demoussage-mobile-640.webp": 102832,
+      "grok/demoussage-mobile-1080.webp": 215878
+    },
+    "media": "c.media({ nom: 'grok/demoussage', alt: \"Toit d'ardoise propre qui brille après la pluie\", cadrage: '53% 55%', cadrageMobile: '49% 57%', sizes: '100vw' })"
+  },
+  "grok/accueil-facade": {
+    "nom": "grok/accueil-facade",
+    "source": "recu/grok/accueil-facade.jpg",
+    "role": "section-fond",
+    "alt": "Façade blanche fraîchement repeinte, volets gris",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "49188e735ff2de92",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 63%"
+    },
+    "cadrage": "55% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,48 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-facade-640.webp",
+      "grok/accueil-facade-1280.webp",
+      "grok/accueil-facade-1920.webp",
+      "grok/accueil-facade-2560.webp",
+      "grok/accueil-facade-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/accueil-facade-640.webp": 39102,
+      "grok/accueil-facade-1280.webp": 120544,
+      "grok/accueil-facade-1920.webp": 199322,
+      "grok/accueil-facade-2560.webp": 282178,
+      "grok/accueil-facade-mobile-640.webp": 58950
+    },
+    "media": "c.media({ nom: 'grok/accueil-facade', alt: \"Façade blanche fraîchement repeinte, volets gris\", cadrage: '55% 63%', cadrageMobile: '50% 63%', sizes: '100vw' })"
+  },
+  "grok/appel-ardoise": {
+    "nom": "grok/appel-ardoise",
+    "source": "recu/grok/appel-ardoise.jpg",
+    "role": "section-fond",
+    "alt": "",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7fb5ae933cdd666b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 41%"
+    },
+    "cadrage": "32% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "centre",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-ardoise-640.webp",
+      "grok/appel-ardoise-1280.webp",
+      "grok/appel-ardoise-1920.webp",
+      "grok/appel-ardoise-2560.webp",
+      "grok/appel-ardoise-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/appel-ardoise-640.webp": 60034,
+      "grok/appel-ardoise-1280.webp": 249448,
+      "grok/appel-ardoise-1920.webp": 288990,
+      "grok/appel-ardoise-2560.webp": 401874,
+      "grok/appel-ardoise-mobile-640.webp": 159600
+    },
+    "media": "c.media({ nom: 'grok/appel-ardoise', alt: \"\", cadrage: '32% 41%', cadrageMobile: '50% 41%', sizes: '100vw' })"
+  },
+  "grok/toiture-ouverture": {
+    "nom": "grok/toiture-ouverture",
+    "source": "recu/grok/toiture-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Faîtage d'un toit d'ardoise fini en zinc",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e7833dab3d95be40",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 205,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/toiture-ouverture-1024.webp",
+      "grok/toiture-ouverture-1168.webp",
+      "grok/toiture-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/toiture-ouverture-1024.webp": 131406,
+      "grok/toiture-ouverture-1168.webp": 154548,
+      "grok/toiture-ouverture-1600.webp": 210870
+    },
+    "media": "c.media({ nom: 'grok/toiture-ouverture', alt: \"Faîtage d'un toit d'ardoise fini en zinc\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/toiture-reparation": {
+    "nom": "grok/toiture-reparation",
+    "source": "recu/grok/toiture-reparation.jpg",
+    "role": "vignette",
+    "alt": "Ardoise neuve glissée à la place d'une ardoise abîmée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "9e1f59affee1ae0d",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/toiture-reparation-640.webp",
+      "grok/toiture-reparation-800.webp"
+    ],
+    "poids": {
+      "grok/toiture-reparation-640.webp": 56740,
+      "grok/toiture-reparation-800.webp": 81010
+    },
+    "media": "c.media({ nom: 'grok/toiture-reparation', alt: \"Ardoise neuve glissée à la place d'une ardoise abîmée\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/toiture-gouttiere": {
+    "nom": "grok/toiture-gouttiere",
+    "source": "recu/grok/toiture-gouttiere.jpg",
+    "role": "vignette",
+    "alt": "Gouttière en zinc perlée de pluie sous un toit d'ardoise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "239786ea6bb56047",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/toiture-gouttiere-640.webp",
+      "grok/toiture-gouttiere-800.webp"
+    ],
+    "poids": {
+      "grok/toiture-gouttiere-640.webp": 35106,
+      "grok/toiture-gouttiere-800.webp": 49108
+    },
+    "media": "c.media({ nom: 'grok/toiture-gouttiere', alt: \"Gouttière en zinc perlée de pluie sous un toit d'ardoise\", cadrage: '50% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/toiture-nettoyage": {
+    "nom": "grok/toiture-nettoyage",
+    "source": "recu/grok/toiture-nettoyage.jpg",
+    "role": "vignette",
+    "alt": "Brosse douce qui nettoie des ardoises",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "02be19b6f953c1fc",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 113,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/toiture-nettoyage-640.webp",
+      "grok/toiture-nettoyage-800.webp"
+    ],
+    "poids": {
+      "grok/toiture-nettoyage-640.webp": 57084,
+      "grok/toiture-nettoyage-800.webp": 81386
+    },
+    "media": "c.media({ nom: 'grok/toiture-nettoyage', alt: \"Brosse douce qui nettoie des ardoises\", cadrage: '50% 38%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/toiture-renovation": {
+    "nom": "grok/toiture-renovation",
+    "source": "recu/grok/toiture-renovation.jpg",
+    "role": "section-fond",
+    "alt": "Longère au toit d'ardoise refait à neuf",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "aaee8934ad4edd73",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "54% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/toiture-renovation-640.webp",
+      "grok/toiture-renovation-1280.webp",
+      "grok/toiture-renovation-1920.webp",
+      "grok/toiture-renovation-2560.webp",
+      "grok/toiture-renovation-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/toiture-renovation-640.webp": 38956,
+      "grok/toiture-renovation-1280.webp": 139678,
+      "grok/toiture-renovation-1920.webp": 236876,
+      "grok/toiture-renovation-2560.webp": 260492,
+      "grok/toiture-renovation-mobile-640.webp": 80158
+    },
+    "media": "c.media({ nom: 'grok/toiture-renovation', alt: \"Longère au toit d'ardoise refait à neuf\", cadrage: '54% 58%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  },
+  "grok/facades-ouverture": {
+    "nom": "grok/facades-ouverture",
+    "source": "recu/grok/facades-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Trois façades fraîchement ravalées sous des toits d'ardoise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7fdc1d203292bc13",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "55% 57%"
+    },
+    "cadrage": "53% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 228,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/facades-ouverture-640.webp",
+      "grok/facades-ouverture-1280.webp",
+      "grok/facades-ouverture-1920.webp",
+      "grok/facades-ouverture-2560.webp",
+      "grok/facades-ouverture-mobile-640.webp",
+      "grok/facades-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/facades-ouverture-640.webp": 26434,
+      "grok/facades-ouverture-1280.webp": 105992,
+      "grok/facades-ouverture-1920.webp": 186438,
+      "grok/facades-ouverture-2560.webp": 261006,
+      "grok/facades-ouverture-mobile-640.webp": 100858,
+      "grok/facades-ouverture-mobile-1080.webp": 231664
+    },
+    "media": "c.media({ nom: 'grok/facades-ouverture', alt: \"Trois façades fraîchement ravalées sous des toits d'ardoise\", cadrage: '53% 36%', cadrageMobile: '55% 57%', sizes: '100vw' })"
+  },
+  "grok/facades-ravalement": {
+    "nom": "grok/facades-ravalement",
+    "source": "recu/grok/facades-ravalement.jpg",
+    "role": "vignette",
+    "alt": "Enduit neuf autour d'un encadrement en granit",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fc4f2eae61455486",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "74% 47%",
+    "sujet": {
+      "x": 43.8,
+      "y": 0,
+      "l": 56.3,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.89,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/facades-ravalement-640.webp",
+      "grok/facades-ravalement-800.webp"
+    ],
+    "poids": {
+      "grok/facades-ravalement-640.webp": 60568,
+      "grok/facades-ravalement-800.webp": 100670
+    },
+    "media": "c.media({ nom: 'grok/facades-ravalement', alt: \"Enduit neuf autour d'un encadrement en granit\", cadrage: '74% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/facades-exterieure": {
+    "nom": "grok/facades-exterieure",
+    "source": "recu/grok/facades-exterieure.jpg",
+    "role": "vignette",
+    "alt": "Volets en bois repeints au pinceau",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7b314e08e996395f",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/facades-exterieure-640.webp",
+      "grok/facades-exterieure-800.webp"
+    ],
+    "poids": {
+      "grok/facades-exterieure-640.webp": 36908,
+      "grok/facades-exterieure-800.webp": 54200
+    },
+    "media": "c.media({ nom: 'grok/facades-exterieure', alt: \"Volets en bois repeints au pinceau\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/facades-interieure": {
+    "nom": "grok/facades-interieure",
+    "source": "recu/grok/facades-interieure.jpg",
+    "role": "vignette",
+    "alt": "Pièce lumineuse fraîchement repeinte",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "60210515440a2147",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 84%",
+    "sujet": {
+      "x": 0,
+      "y": 50,
+      "l": 100,
+      "h": 45.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 44,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/facades-interieure-640.webp",
+      "grok/facades-interieure-800.webp"
+    ],
+    "poids": {
+      "grok/facades-interieure-640.webp": 15122,
+      "grok/facades-interieure-800.webp": 22620
+    },
+    "media": "c.media({ nom: 'grok/facades-interieure', alt: \"Pièce lumineuse fraîchement repeinte\", cadrage: '50% 84%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/facades-finitions": {
+    "nom": "grok/facades-finitions",
+    "source": "recu/grok/facades-finitions.jpg",
+    "role": "vignette",
+    "alt": "Raccord net entre un mur blanc et une menuiserie grise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "f76eb5c92dc7cca8",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "74% 50%",
+    "sujet": {
+      "x": 33.2,
+      "y": 0,
+      "l": 66.8,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/facades-finitions-640.webp",
+      "grok/facades-finitions-800.webp"
+    ],
+    "poids": {
+      "grok/facades-finitions-640.webp": 16904,
+      "grok/facades-finitions-800.webp": 28482
+    },
+    "media": "c.media({ nom: 'grok/facades-finitions', alt: \"Raccord net entre un mur blanc et une menuiserie grise\", cadrage: '74% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/entretien-ouverture": {
+    "nom": "grok/entretien-ouverture",
+    "source": "recu/grok/entretien-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Jardin entretenu derrière une maison au toit d'ardoise",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "191e5c792524ab4a",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/entretien-ouverture-1024.webp",
+      "grok/entretien-ouverture-1168.webp",
+      "grok/entretien-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/entretien-ouverture-1024.webp": 246928,
+      "grok/entretien-ouverture-1168.webp": 295756,
+      "grok/entretien-ouverture-1600.webp": 289928
+    },
+    "media": "c.media({ nom: 'grok/entretien-ouverture', alt: \"Jardin entretenu derrière une maison au toit d'ardoise\", cadrage: '56% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/entretien-nettoyage": {
+    "nom": "grok/entretien-nettoyage",
+    "source": "recu/grok/entretien-nettoyage.jpg",
+    "role": "vignette",
+    "alt": "Hall d'immeuble propre, sol fraîchement lavé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f7a763eae63cd9de",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 79,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/entretien-nettoyage-640.webp",
+      "grok/entretien-nettoyage-800.webp"
+    ],
+    "poids": {
+      "grok/entretien-nettoyage-640.webp": 24286,
+      "grok/entretien-nettoyage-800.webp": 35570
+    },
+    "media": "c.media({ nom: 'grok/entretien-nettoyage', alt: \"Hall d'immeuble propre, sol fraîchement lavé\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/entretien-bricolage": {
+    "nom": "grok/entretien-bricolage",
+    "source": "recu/grok/entretien-bricolage.jpg",
+    "role": "vignette",
+    "alt": "Sac à outils à côté d'une étagère posée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "82c7cbe1114e02c7",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 27,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/entretien-bricolage-640.webp",
+      "grok/entretien-bricolage-800.webp"
+    ],
+    "poids": {
+      "grok/entretien-bricolage-640.webp": 45076,
+      "grok/entretien-bricolage-800.webp": 69744
+    },
+    "media": "c.media({ nom: 'grok/entretien-bricolage', alt: \"Sac à outils à côté d'une étagère posée\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/entretien-debarras": {
+    "nom": "grok/entretien-debarras",
+    "source": "recu/grok/entretien-debarras.jpg",
+    "role": "vignette",
+    "alt": "Palettes en bois et ferraille triées dans une cour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4d776db40daae575",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 131,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/entretien-debarras-640.webp",
+      "grok/entretien-debarras-800.webp"
+    ],
+    "poids": {
+      "grok/entretien-debarras-640.webp": 59052,
+      "grok/entretien-debarras-800.webp": 87700
+    },
+    "media": "c.media({ nom: 'grok/entretien-debarras', alt: \"Palettes en bois et ferraille triées dans une cour\", cadrage: '50% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/devis-ouverture": {
+    "nom": "grok/devis-ouverture",
+    "source": "recu/grok/devis-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Bord de toit d'ardoise et gouttière sous un ciel qui se dégage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a196ea4ab4ac84d6",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 11.6,
+      "l": 86.4,
+      "h": 86.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 304,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/devis-ouverture-1024.webp",
+      "grok/devis-ouverture-1168.webp",
+      "grok/devis-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/devis-ouverture-1024.webp": 169972,
+      "grok/devis-ouverture-1168.webp": 200862,
+      "grok/devis-ouverture-1600.webp": 278874
+    },
+    "media": "c.media({ nom: 'grok/devis-ouverture', alt: \"Bord de toit d'ardoise et gouttière sous un ciel qui se dégage\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/404-ardoise": {
+    "nom": "grok/404-ardoise",
+    "source": "recu/grok/404-ardoise.jpg",
+    "role": "section-fond",
+    "alt": "Une ardoise tombée sur la pelouse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "32db349cd05247f9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 54%"
+    },
+    "cadrage": "49% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/404-ardoise-640.webp",
+      "grok/404-ardoise-1280.webp",
+      "grok/404-ardoise-1920.webp",
+      "grok/404-ardoise-2560.webp",
+      "grok/404-ardoise-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/404-ardoise-640.webp": 44636,
+      "grok/404-ardoise-1280.webp": 135540,
+      "grok/404-ardoise-1920.webp": 215542,
+      "grok/404-ardoise-2560.webp": 291266,
+      "grok/404-ardoise-mobile-640.webp": 58864
+    },
+    "media": "c.media({ nom: 'grok/404-ardoise', alt: \"Une ardoise tombée sur la pelouse\", cadrage: '49% 54%', cadrageMobile: '50% 54%', sizes: '100vw' })"
+  }
+}

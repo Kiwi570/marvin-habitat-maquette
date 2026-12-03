@@ -1,0 +1,370 @@
+{
+  "client": "Marvin Habitat",
+  "activite": "bâtiment",
+  "direction": "Ardoise et balise",
+  "date": "2026-12-03T14:41:03.265Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre, titre à gauche (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide view of a Breton-style detached house with a steep, perfectly neat natural slate roof, zinc gutters and white render walls, the roof filling the upper right of the frame seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre, titre à gauche (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide view of a Breton-style detached house with a steep, perfectly neat natural slate roof, zinc gutters and white render walls, the roof filling the upper right of the frame seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metier-toiture",
+      "fichier": "metier-toiture.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Toiture et zinguerie »",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of rows of freshly laid natural slates on a roof, overlapping neatly on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metier-facades",
+      "fichier": "metier-facades.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Façades et peinture »",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of a white mineral render façade being painted with a long-handled paint roller, half of the wall already crisp and bright, grey window shutters on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metier-entretien",
+      "fichier": "metier-entretien.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Entretien et petits travaux »",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of a freshly trimmed garden hedge along a gravel path in front of a slate-roofed house, pruning shears in use on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "demoussage",
+      "fichier": "demoussage.jpg",
+      "page": "accueil",
+      "emplacement": "Grande image qui s'ouvre en plein écran (nettoyage et démoussage) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Low-angle view along a clean, moss-free natural slate roof glistening after rain, water beads on the slates, a neat zinc ridge line, the sky clearing behind with a pale break of sun, no people, no tools. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "demoussage",
+      "fichier": "demoussage-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Grande image qui s'ouvre en plein écran (nettoyage et démoussage) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Low-angle view along a clean, moss-free natural slate roof glistening after rain, water beads on the slates, a neat zinc ridge line, the sky clearing behind with a pale break of sun, no people, no tools. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-facade",
+      "fichier": "accueil-facade.jpg",
+      "page": "accueil",
+      "emplacement": "Section façades : image révélée par un coup de rouleau",
+      "role": "section-fond",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Front view of a freshly painted white render façade with pale grey shutters and a slate roof edge at the top, crisp clean finish, soft morning light, a few garden plants at the base, nobody. Landscape composition, aspect ratio 3:2, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-ardoise",
+      "fichier": "appel-ardoise.jpg",
+      "page": "accueil",
+      "emplacement": "Fond de l'appel final (texture d'ardoise sombre)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Straight-on texture of dark natural slates laid in regular overlapping rows, wet after rain, raking light revealing the cleft surface, filling the whole frame edge to edge, no objects. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty space in the middle of the frame for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "toiture-ouverture",
+      "fichier": "toiture-ouverture.jpg",
+      "page": "toiture",
+      "emplacement": "Ouverture de la page Toiture, image à droite du titre",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of the ridge of a natural slate roof finished with a neat zinc ridge flashing, seen from the roof slope, clearing sky on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "toiture-reparation",
+      "fichier": "toiture-reparation.jpg",
+      "page": "toiture",
+      "emplacement": "Carte « Réparation »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of a single new slate being slid into place among older slates on a roof, close-up on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "toiture-gouttiere",
+      "fichier": "toiture-gouttiere.jpg",
+      "page": "toiture",
+      "emplacement": "Carte « Gouttières »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Macro view of a clean matte zinc half-round gutter running under the edge of a slate roof, rain droplets pearling into round beads, low grazing light, shallow depth of field, no people, no tools. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "toiture-nettoyage",
+      "fichier": "toiture-nettoyage.jpg",
+      "page": "toiture",
+      "emplacement": "Carte « Nettoyage et démoussage »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of a soft long brush gently sweeping a clean slate roof, slates bright and moss-free on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "toiture-renovation",
+      "fichier": "toiture-renovation.jpg",
+      "page": "toiture",
+      "emplacement": "Bande « Rénovation » pleine largeur",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide view of a long Breton-style stone house with a brand new, perfectly regular natural slate roof and zinc details, seen from the side seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-ouverture",
+      "fichier": "facades-ouverture.jpg",
+      "page": "facades",
+      "emplacement": "Ouverture de la page Façades, bandeau panoramique sous le titre (ordinateur)",
+      "role": "section-fond",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "A row of three freshly painted townhouse façades in soft white, pale grey and light sand render, with slate roofs and neat shutters, seen straight on, gentle morning light after rain, nobody. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-ouverture",
+      "fichier": "facades-ouverture-mobile.jpg",
+      "page": "facades",
+      "emplacement": "Ouverture de la page Façades, bandeau panoramique sous le titre (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "A row of three freshly painted townhouse façades in soft white, pale grey and light sand render, with slate roofs and neat shutters, seen straight on, gentle morning light after rain, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-ravalement",
+      "fichier": "facades-ravalement.jpg",
+      "page": "facades",
+      "emplacement": "Carte « Ravalement »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Close-up of a freshly restored mineral render wall with a fine even texture meeting a pale granite window surround, raking light, no objects. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-exterieure",
+      "fichier": "facades-exterieure.jpg",
+      "page": "facades",
+      "emplacement": "Carte « Peinture extérieure »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of wooden window shutters being painted in a soft grey-blue with a flat brush on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-interieure",
+      "fichier": "facades-interieure.jpg",
+      "page": "facades",
+      "emplacement": "Carte « Peinture intérieure »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "A bright empty living room with a freshly painted soft white wall, a paint roller resting on its tray on a protective drop cloth, wooden floor, window light, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "facades-finitions",
+      "fichier": "facades-finitions.jpg",
+      "page": "facades",
+      "emplacement": "Carte « Finitions »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Close-up of a perfectly crisp painted edge where a white wall meets a pale grey window frame, masking tape just removed, raking light, no objects. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entretien-ouverture",
+      "fichier": "entretien-ouverture.jpg",
+      "page": "entretien",
+      "emplacement": "Ouverture de la page Entretien, image à côté des mots géants",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "A tidy small back garden behind a slate-roofed house, lawn freshly mown, hedge trimmed, swept stone path, a wheelbarrow and a rake resting neatly, soft morning light, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entretien-nettoyage",
+      "fichier": "entretien-nettoyage.jpg",
+      "page": "entretien",
+      "emplacement": "Carte « Nettoyage de bâtiments »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "A clean, bright shared entrance hall of a small residential building, freshly mopped tiled floor, a cleaning bucket and mop standing neatly in a corner, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entretien-bricolage",
+      "fichier": "entretien-bricolage.jpg",
+      "page": "entretien",
+      "emplacement": "Carte « Homme toutes mains »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "visages"
+      ],
+      "consigne": "Close-up of a tidy open tool bag on a wooden floor next to a newly fixed wooden shelf on a white wall on a tidy site, neat professional workmanship, a work-gloved hand at the edge of the frame (hand only, no face, no body), raking sunlight revealing the texture. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "entretien-debarras",
+      "fichier": "entretien-debarras.jpg",
+      "page": "entretien",
+      "emplacement": "Carte « Ferraille et palettes »",
+      "role": "vignette",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Wooden pallets stacked neatly and a few pieces of scrap metal sorted beside them in a clean gravel yard, soft daylight, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "devis-ouverture",
+      "fichier": "devis-ouverture.jpg",
+      "page": "devis",
+      "emplacement": "Ouverture de la page Devis, image à côté du formulaire",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Looking up at the edge of a natural slate roof with a zinc gutter and downpipe against a clearing blue sky after rain, water drops falling from the gutter, no people, no tools. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "404-ardoise",
+      "fichier": "404-ardoise.jpg",
+      "page": "404",
+      "emplacement": "Page 404 : l'ardoise tombée",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single natural slate lying flat on a green lawn after rain, the edge of a slate roof and a zinc gutter visible above, humorous but clean scene, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, fresh, clean and reassuring mood, palette of cool slate grey-blue, soft off-white sky, wet dark slate and small touches of warm safety orange, soft daylight just after a rain shower, sky clearing with a pale break of sun, tactile natural slate, matte zinc, white mineral render and pale granite, set in a residential suburb of western France with Breton-style houses on a fresh spring morning after rain, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

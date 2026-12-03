@@ -1,0 +1,15 @@
+{
+ "prestations": [
+  { "id": "ravalement", "image": "grok/facades-ravalement", "titre": "Ravalement de façade", "texte": "Nettoyage, reprise des enduits et des fissures superficielles, puis mise en peinture : la façade retrouve un aspect net.", "sujet": "facade" },
+  { "id": "exterieur", "image": "grok/facades-exterieure", "titre": "Peinture extérieure", "texte": "Murs, volets, boiseries et menuiseries extérieures, avec une préparation soignée des supports.", "sujet": "facade" },
+  { "id": "interieur", "image": "grok/facades-interieure", "titre": "Peinture intérieure", "texte": "Murs et plafonds, pièce par pièce, protections posées avant de commencer.", "sujet": "peinture" },
+  { "id": "finitions", "image": "grok/facades-finitions", "titre": "Finitions du bâtiment", "texte": "Raccords, angles, encadrements : les détails qui font un travail propre.", "sujet": "peinture" }
+ ],
+ "murs": [ { "nom": "Blanc cassé", "c": "#F1EEE6" }, { "nom": "Gris perle", "c": "#D9DCDB" }, { "nom": "Sable", "c": "#E6D9C2" }, { "nom": "Ocre doux", "c": "#E3C79A" } ],
+ "volets": [ { "nom": "Gris ardoise", "c": "#3C4852" }, { "nom": "Bleu breton", "c": "#2F5D8A" }, { "nom": "Vert d'eau", "c": "#7FA79A" }, { "nom": "Rouge brique", "c": "#9C3D2E" } ],
+ "faq": [
+  { "q": "Peut-on peindre une façade en toute saison ?", "r": "Il faut un temps sec et des températures douces : on évite la pluie, le gel et les fortes chaleurs." },
+  { "q": "Faites-vous l'intérieur et l'extérieur ?", "r": "Oui, Marvin Habitat fait la peinture intérieure et extérieure, ainsi que le ravalement des façades." },
+  { "q": "Faut-il une autorisation pour changer la couleur d'une façade ?", "r": "Souvent oui : une déclaration préalable en mairie peut être demandée. Renseignez-vous auprès de votre commune avant de choisir." }
+ ]
+}

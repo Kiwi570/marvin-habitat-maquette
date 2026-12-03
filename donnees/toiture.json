@@ -1,0 +1,21 @@
+{
+ "services": [
+  { "id": "reparation", "image": "grok/toiture-reparation", "titre": "Réparation", "texte": "Ardoises ou tuiles glissées, cassées ou envolées, faîtage et rives qui bougent, infiltration : on reprend ce qui doit l'être.", "sujet": "toiture" },
+  { "id": "nettoyage", "image": "grok/toiture-nettoyage", "titre": "Nettoyage et démoussage", "texte": "On retire la mousse et les dépôts qui retiennent l'eau sur la couverture, puis on nettoie.", "sujet": "toiture" },
+  { "id": "gouttieres", "image": "grok/toiture-gouttiere", "titre": "Gouttières", "texte": "Pose de gouttières et de descentes, pour recueillir l'eau du toit et l'éloigner des murs.", "sujet": "gouttieres" }
+ ],
+ "signes": [
+  { "icone": "tache", "titre": "Une tache au plafond", "texte": "Souvent le signe d'une infiltration par la couverture ou un raccord." },
+  { "icone": "ardoise", "titre": "Une ardoise ou une tuile qui a glissé", "texte": "Elle laisse passer l'eau et peut entraîner ses voisines." },
+  { "icone": "mousse", "titre": "De la mousse épaisse", "texte": "Elle retient l'humidité contre la couverture, surtout sur le versant nord." },
+  { "icone": "gouttiere", "titre": "Une gouttière qui déborde", "texte": "Bouchée ou mal inclinée, elle renvoie l'eau sur la façade." },
+  { "icone": "coulure", "titre": "Des coulures sur la façade", "texte": "L'eau ne part pas où elle devrait : gouttière ou descente à vérifier." },
+  { "icone": "faitage", "titre": "Un faîtage ou des rives qui bougent", "texte": "Le vent s'y engouffre : mieux vaut reprendre avant la prochaine tempête." }
+ ],
+ "faq": [
+  { "q": "Quand démousser une toiture ?", "r": "Plutôt au printemps ou à l'automne, par temps sec et hors période de gel." },
+  { "q": "Faut-il refaire tout le toit pour une fuite ?", "r": "Pas forcément : souvent, remplacer quelques éléments ou reprendre un raccord suffit. Un passage sur place permet de le dire." },
+  { "q": "À quoi servent vraiment les gouttières ?", "r": "Elles recueillent l'eau du toit et l'éloignent des murs et du pied de la maison, ce qui évite les coulures et l'humidité." },
+  { "q": "Intervenez-vous pour un simple entretien ?", "r": "Oui : nettoyage, démoussage, gouttières et petites réparations font partie du métier de Marvin Habitat." }
+ ]
+}

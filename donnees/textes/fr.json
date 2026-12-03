@@ -1,0 +1,309 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander un devis",
+    "appeler": "Appeler",
+    "sommaire": "Le site",
+    "confort": "L'entreprise",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, illustrations générées.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Toiture · Façades · Entretien",
+    "devisCourt": "Devis",
+    "metiers": "Les métiers",
+    "ville": "Basé à Rennes (35)",
+    "piedTexte": "Couverture, zinguerie, façades, peinture et entretien, à Rennes.",
+    "identite": "Entreprise individuelle · SIREN 849 217 872 · RCS Rennes",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Marvin Habitat : couvreur, zingueur et peintre à Rennes",
+      "description": "Couverture, réparation et entretien de toitures, démoussage, gouttières, ravalement de façades, peinture et petits travaux à Rennes.",
+      "nav": "Accueil",
+      "partageAlt": "Marvin Habitat, toiture et façades à Rennes : maison au toit d'ardoise après la pluie",
+      "accroche": "Votre toit, de la gouttière au faîtage"
+    },
+    "toiture": {
+      "titre": "Toiture et zinguerie à Rennes : Marvin Habitat",
+      "description": "Réparation, rénovation et entretien de toitures, nettoyage et démoussage, pose de gouttières à Rennes.",
+      "nav": "Toiture",
+      "partageAlt": "Toiture et zinguerie : faîtage d'un toit d'ardoise fini en zinc",
+      "accroche": "Un toit sain, rang après rang"
+    },
+    "facades": {
+      "titre": "Façades et peinture à Rennes : Marvin Habitat",
+      "description": "Ravalement de façades, peinture extérieure et intérieure, finitions du bâtiment à Rennes.",
+      "nav": "Façades",
+      "partageAlt": "Façades et peinture : façades fraîchement ravalées",
+      "accroche": "Des façades qui ont bonne mine"
+    },
+    "entretien": {
+      "titre": "Entretien et petits travaux à Rennes : Marvin Habitat",
+      "description": "Petits travaux de jardinage, nettoyage de bâtiments, homme toutes mains, récupération de ferraille et de palettes.",
+      "nav": "Entretien",
+      "partageAlt": "Entretien et petits travaux : jardin entretenu",
+      "accroche": "Les petits travaux, aussi"
+    },
+    "devis": {
+      "titre": "Demander un devis : Marvin Habitat, Rennes",
+      "description": "Décrivez vos travaux de toiture, de façade, de peinture ou d'entretien en quelques étapes.",
+      "nav": "Devis",
+      "partageAlt": "Demander un devis à Marvin Habitat",
+      "accroche": "Décrivez vos travaux"
+    },
+    "404": {
+      "titre": "Page introuvable : Marvin Habitat",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "ouv": {
+      "surtitre": "Couvreur, zingueur et peintre à Rennes",
+      "t1": "Votre toit,",
+      "t2": "de la gouttière",
+      "t3a": "au ",
+      "t3b": "faîtage",
+      "t3c": ".",
+      "texte": "Couverture, zinguerie, façades et peinture : un artisan qui répare, nettoie et remet en état votre maison, du haut du toit jusqu'au pied des murs.",
+      "action": "Demander un devis",
+      "secondaire": "Voir les métiers",
+      "alt": "Maison au toit d'ardoise après la pluie, le ciel s'éclaircit"
+    },
+    "metiers": {
+      "surtitre": "Trois métiers",
+      "titre": "Le toit, les murs et les abords",
+      "texte": "Marvin Habitat s'occupe de l'enveloppe de la maison et de son entretien : un seul interlocuteur, du faîtage jusqu'au jardin."
+    },
+    "rangs": {
+      "surtitre": "La toiture",
+      "titre": "Le toit, rang par rang",
+      "texte": "Une toiture se pose du bas vers le haut : chaque rang recouvre le précédent. On la répare et on l'entretient avec la même logique.",
+      "dessin": "Dessin d'une toiture d'ardoises qui se pose rang par rang",
+      "lien": "Tout sur la toiture"
+    },
+    "demoussage": {
+      "g": "Après l'hiver,",
+      "d": "un toit qui respire.",
+      "legende": "Nettoyage et démoussage de toiture : la mousse retirée, la couverture sèche plus vite.",
+      "lien": "Le nettoyage en détail",
+      "alt": "Toit d'ardoise propre qui brille après la pluie"
+    },
+    "facades": {
+      "surtitre": "Façades et peinture",
+      "titre": "Des murs qui retrouvent leur couleur",
+      "texte": "On prépare les supports, puis on peint : la façade comme les pièces de la maison.",
+      "l1": "Ravalement de façades",
+      "l2": "Peinture extérieure",
+      "l3": "Peinture intérieure",
+      "l4": "Finitions du bâtiment",
+      "lien": "Voir les façades",
+      "alt": "Façade blanche fraîchement repeinte, volets gris"
+    },
+    "petits": {
+      "surtitre": "Et pour le reste",
+      "titre": "Les petits travaux, aussi",
+      "texte": "Entre deux chantiers, Marvin Habitat s'occupe aussi de l'entretien courant de la maison et de ses abords.",
+      "lien": "Voir l'entretien"
+    },
+    "zone": {
+      "surtitre": "Où intervient Marvin Habitat",
+      "titre": "Basé à Rennes",
+      "texte": "L'entreprise travaille depuis Rennes. Vous êtes ailleurs en Ille-et-Vilaine ? Indiquez votre commune dans la demande : on vous dit si l'on peut venir.",
+      "plan": "Plan schématique de Rennes : la rocade, la Vilaine et le centre",
+      "rocade": "Rocade",
+      "vilaine": "La Vilaine",
+      "rennes": "Rennes",
+      "action": "Indiquer ma commune"
+    },
+    "etapes": {
+      "surtitre": "Comment se passe une demande",
+      "titre": "Quatre étapes, du premier message au chantier",
+      "texte": "Une demande simple, sans engagement de votre part tant que le devis n'est pas accepté."
+    }
+  },
+  "appel": {
+    "titre": "Un toit qui fuit, une façade à reprendre ?",
+    "texte": "Décrivez vos travaux en quelques étapes : type de chantier, commune, photos si vous en avez.",
+    "action": "Demander un devis",
+    "secondaire": "Revoir les métiers"
+  },
+  "toiture": {
+    "ouv": {
+      "surtitre": "Toiture et zinguerie",
+      "t1": "Un toit sain,",
+      "t2a": "rang après ",
+      "t2b": "rang",
+      "t2c": ".",
+      "texte": "Couverture, rénovation, réparation et entretien de toitures, nettoyage et démoussage, pose de gouttières.",
+      "action": "Demander un devis toiture",
+      "alt": "Faîtage d'un toit d'ardoise fini en zinc"
+    },
+    "services": {
+      "surtitre": "Ce que fait Marvin Habitat",
+      "titre": "Réparer, nettoyer, poser",
+      "texte": "Les interventions les plus courantes sur un toit, de la petite réparation à l'entretien régulier.",
+      "action": "Demander un devis"
+    },
+    "renovation": {
+      "surtitre": "Rénovation",
+      "titre": "Quand la couverture a fait son temps",
+      "texte": "Ardoises ou tuiles fatiguées, fuites à répétition : on rénove la couverture et ses raccords en zinc.",
+      "action": "Parler de ma rénovation",
+      "alt": "Longère au toit d'ardoise refait à neuf"
+    },
+    "signes": {
+      "surtitre": "À surveiller",
+      "titre": "Les signes qui doivent alerter",
+      "texte": "Un de ces signes chez vous ? Mieux vaut faire vérifier avant que l'eau n'abîme la charpente ou l'isolant.",
+      "action": "Faire vérifier"
+    },
+    "faq": {
+      "titre": "Questions fréquentes"
+    }
+  },
+  "facades": {
+    "ouv": {
+      "surtitre": "Façades et peinture",
+      "t1": "Des façades",
+      "t2a": "qui ont ",
+      "t2b": "bonne mine",
+      "t2c": ".",
+      "texte": "Ravalement, peinture extérieure et intérieure, finitions : la maison remise au propre, dedans comme dehors.",
+      "action": "Demander un devis façade",
+      "alt": "Trois façades fraîchement ravalées sous des toits d'ardoise"
+    },
+    "prestations": {
+      "surtitre": "Les prestations",
+      "titre": "Préparer, peindre, finir"
+    },
+    "nuancier": {
+      "surtitre": "Pour se projeter",
+      "titre": "Essayez une teinte",
+      "texte": "Choisissez une couleur de mur et une couleur de volets sur la façade dessinée.",
+      "murs": "Couleur des murs",
+      "volets": "Couleur des volets",
+      "note": "Aperçu illustratif : les teintes réelles se choisissent sur nuancier, avec vous, et selon les règles de votre commune.",
+      "dessin": "Façade dessinée qui change de couleur",
+      "action": "Demander un devis peinture"
+    },
+    "faq": {
+      "titre": "Questions fréquentes"
+    }
+  },
+  "entretien": {
+    "ouv": {
+      "surtitre": "Entretien et petits travaux",
+      "t1": "Les petits travaux,",
+      "t2b": "aussi",
+      "t2c": ".",
+      "texte": "Jardin, nettoyage de bâtiments, petits travaux, ferraille et palettes : ce qu'on repousse souvent, fait par quelqu'un qui connaît la maison.",
+      "action": "Demander un devis",
+      "alt": "Jardin entretenu derrière une maison au toit d'ardoise",
+      "mots1": "Jardin · Nettoyage · Petits travaux ·",
+      "mots2": "Ferraille · Palettes · Entretien ·"
+    },
+    "services": {
+      "surtitre": "Quatre services",
+      "titre": "Ce qu'on peut faire pour vous"
+    },
+    "maison": {
+      "surtitre": "Toute la maison",
+      "titre": "Du toit au jardin, le même artisan",
+      "texte": "Une gouttière à nettoyer, une haie à tailler, une façade à repeindre : une seule demande suffit.",
+      "toit": "Le toit",
+      "murs": "Les murs",
+      "abords": "Les abords",
+      "dessin": "Maison dessinée : le toit, les murs et les abords"
+    }
+  },
+  "devis": {
+    "ouv": {
+      "surtitre": "Devis et contact",
+      "titre": "Demander un devis",
+      "texte": "Quelques questions pour décrire vos travaux. Marvin Habitat vous recontacte pour en parler.",
+      "note": "Maquette : la demande est simulée, rien n'est envoyé.",
+      "alt": "Bord de toit d'ardoise et gouttière sous un ciel qui se dégage",
+      "commencer": "Décrire mes travaux"
+    },
+    "entreprise": {
+      "titre": "L'entreprise",
+      "nom": "Marvin Habitat",
+      "dirigeant": "Marvin Adam, artisan",
+      "ville": "Basé à Rennes (35)",
+      "siren": "SIREN 849 217 872 · RCS Rennes"
+    },
+    "form": {
+      "e1": "Vos travaux",
+      "q1": "De quels travaux s'agit-il ?",
+      "toiture": "Toiture",
+      "toitureT": "Réparation, rénovation, entretien.",
+      "gouttieres": "Gouttières",
+      "gouttieresT": "Pose, remplacement.",
+      "demoussage": "Nettoyage, démoussage",
+      "demoussageT": "Toiture ou façade.",
+      "facade": "Façade",
+      "facadeT": "Ravalement, peinture extérieure.",
+      "peinture": "Peinture intérieure",
+      "peintureT": "Murs, plafonds, finitions.",
+      "entretien": "Entretien, petits travaux",
+      "entretienT": "Jardin, nettoyage, ferraille.",
+      "e2": "Le logement",
+      "q2": "Où et pour quand ?",
+      "commune": "Commune",
+      "communeAide": "Par exemple : Rennes, Cesson-Sévigné, Pacé…",
+      "type": "Type de bâtiment",
+      "maison": "Maison",
+      "appartement": "Appartement",
+      "immeuble": "Immeuble ou local",
+      "delai": "Échéance souhaitée",
+      "d0": "Pas d'échéance particulière",
+      "d1": "Dès que possible",
+      "d2": "Dans les trois mois",
+      "d3": "Plus tard",
+      "e3": "Description",
+      "q3": "Décrivez la situation",
+      "message": "Votre message",
+      "messageAide": "Ce que vous voyez, depuis quand, la taille approximative.",
+      "photos": "Photos (facultatif)",
+      "photosAide": "Dans cette maquette, les photos ne sont pas envoyées.",
+      "e4": "Coordonnées",
+      "q4": "Comment vous joindre ?",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "accord": "J'accepte que ces informations servent uniquement à répondre à ma demande.",
+      "rgpd": "Vos données servent uniquement à traiter votre demande. Politique de confidentialité : à compléter.",
+      "obligatoire": "Les champs marqués d'un astérisque sont obligatoires.",
+      "e5": "Récapitulatif",
+      "q5": "Tout est juste ?",
+      "recap": "Le récapitulatif de vos réponses s'affiche ici.",
+      "retour": "Retour",
+      "continuer": "Continuer",
+      "revenir": "Revenir au récapitulatif",
+      "envoyer": "Envoyer la demande",
+      "merci": "Merci, votre demande est prête.",
+      "simule": "Démonstration : rien n'a été envoyé. Sur le site en ligne, la demande serait transmise à Marvin Habitat.",
+      "nouvelle": "Nouvelle demande"
+    }
+  },
+  "introuvable": {
+    "surtitre": "Erreur 404",
+    "titre": "Cette page a glissé du toit.",
+    "texte": "Elle n'existe pas ou plus. Revenez à l'accueil, ou décrivez directement vos travaux.",
+    "retour": "Revenir à l'accueil",
+    "devis": "Demander un devis",
+    "alt": "Une ardoise tombée sur la pelouse"
+  }
+}

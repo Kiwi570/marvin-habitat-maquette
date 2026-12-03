@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Directions Marvin Habitat et AM 64</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400;600&family=Gloock&family=Manrope:wght@400;600;700&family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  planche de travail d'un directeur artistique : trois directions côte à côte, concrètes
+   IDEA   une planche de matériaux de chantier : chaque direction est un échantillon posé sur l'établi
+   PICTURE une ouverture dessinée par direction (ardoises, gouttière de zinc, mur de galets)
+   COLOUR fond neutre papier, chaque carte garde ses propres couleurs
+   TYPE   les polices proposées elles-mêmes ; Instrument Sans pour la planche */
+:root{color-scheme:light;--bg:#ECEBE7;--ink:#1d1f22;--mute:#5b5f64}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(28px,4vw,56px) max(5vw,16px) 12px;max-width:1320px;margin:auto}
+header h1{font:700 clamp(30px,4vw,46px)/1.05 "Instrument Sans",sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;max-width:72ch;color:var(--mute)}
+.wrap{max-width:1320px;margin:auto;padding:18px max(5vw,16px) 64px;display:grid;gap:28px}
+.client{font-weight:600;font-size:14px;letter-spacing:.02em;color:var(--mute);margin:26px 0 -10px}
+.dir{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06),0 18px 40px -24px rgba(0,0,0,.35)}
+@media(max-width:900px){.dir{grid-template-columns:minmax(0,1fr)}}
+.hero{position:relative;min-height:420px;padding:28px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero svg.fond{position:absolute;inset:0;width:100%;height:100%}
+.hero .t{position:relative;z-index:1}
+.d1 .hero .t{background:#F4F3EF;margin:0 -28px -28px;padding:26px 28px 28px}
+.reco{position:absolute;top:18px;left:18px;z-index:2;font:600 13px/1 "Instrument Sans";padding:8px 12px;border-radius:99px}
+.info{padding:26px 28px 28px;display:grid;gap:16px;align-content:start}
+.info h2{margin:0;font:700 22px/1.2 "Instrument Sans"}
+.info p{margin:0}
+.lab{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.pal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sw{border-radius:10px;padding:10px;min-height:86px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;border:1px solid rgba(0,0,0,.08)}
+.sw b{font-weight:600}
+.typo{display:grid;gap:4px;border-top:1px solid #e6e4df;padding-top:12px}
+ul{margin:0;padding-left:18px}li{margin:3px 0}
+.fav{font-size:14px;color:var(--mute)}
+/* D1 ardoise */
+.d1 .hero{background:#F4F3EF;color:#1F2830}
+.d1 h3{font:900 clamp(36px,4.6vw,58px)/.98 "Archivo",sans-serif;font-variation-settings:"wdth" 112;margin:0 0 12px;letter-spacing:-.01em}
+.d1 h3 em{font-style:normal;color:#B8441A}
+.d1 .btn{background:#F26B30;color:#1F2830}
+.d1 .reco{background:#1F2830;color:#F4F3EF}
+/* D2 zinc */
+.d2 .hero{background:#33475B;color:#F6F4EF}
+.d2 h3{font:400 clamp(38px,4.8vw,62px)/1.02 "Gloock",serif;margin:0 0 12px}
+.d2 h3 em{color:#8FC7B8}
+.d2 .btn{background:#2A7365;color:#fff}
+/* D3 galets */
+.d3 .hero{background:#F1EEE8;color:#2F3338}
+.d3 h3{font:900 clamp(44px,5.6vw,76px)/.92 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:0 0 12px}
+.d3 h3 em{font-style:normal;color:#8E2B22}
+.d3 .btn{background:#8E2B22;color:#fff}
+.hero p.sous{margin:0 0 16px;max-width:36ch}
+.btn{display:inline-block;padding:13px 18px;border-radius:8px;font-weight:600;font-size:15px}
+.ill{position:absolute;right:12px;bottom:10px;font-size:11px;opacity:.7;z-index:1}
+.plan{background:#fff;border-radius:18px;padding:26px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.plan h2{grid-column:1/-1;margin:0;font:700 22px/1.2 "Instrument Sans"}
+.page{border:1px solid #e6e4df;border-radius:12px;padding:14px 16px}
+.page b{display:block;margin-bottom:4px}
+.page.v2{background:#f6f5f2;color:var(--mute)}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:#1F2830;color:#fff;margin-left:6px;white-space:nowrap}
+.tag.g{background:#d9d6cf;color:#333}
+</style>
+</head>
+<body>
+<header>
+  <h1>Deux artisans, trois directions possibles</h1>
+  <p>Marvin Habitat (couvreur-peintre à Rennes) : deux directions. AM 64 (tous corps d'état près de Pau) : une direction, à lancer seulement si l'entreprise est confirmée en activité. Les titres et sous-titres ci-dessous sont des exemples de ton, pas les textes définitifs.</p>
+</header>
+<main class="wrap">
+
+<div class="client">MARVIN HABITAT · Rennes · toiture, zinguerie, façades, peinture, entretien</div>
+
+<section class="dir d1">
+  <div class="hero">
+    <span class="reco">Recommandée</span>
+    <svg class="fond" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4752"/><stop offset="1" stop-color="#232d35"/></linearGradient>
+        <pattern id="rang" width="64" height="30" patternUnits="userSpaceOnUse">
+          <rect x="1" y="0" width="30" height="40" rx="2" fill="url(#sl)"/><rect x="33" y="0" width="30" height="40" rx="2" fill="url(#sl)"/>
+          <rect x="1" y="0" width="30" height="2" fill="#56636e"/><rect x="33" y="0" width="30" height="2" fill="#56636e"/>
+        </pattern>
+        <pattern id="rang2" href="#rang" x="16"/>
+      </defs>
+      <g transform="translate(40 -30) rotate(-6)">
+        <rect width="700" height="30" y="0" fill="url(#rang)"/><rect width="700" height="30" y="24" fill="url(#rang2)" transform="translate(16 0)"/>
+        <rect width="700" height="30" y="48" fill="url(#rang)"/><rect width="700" height="30" y="72" fill="url(#rang)" transform="translate(16 0)"/>
+        <rect width="700" height="30" y="96" fill="url(#rang)"/><rect width="700" height="30" y="120" fill="url(#rang)" transform="translate(16 0)"/>
+        <rect width="700" height="30" y="144" fill="url(#rang)"/><rect width="700" height="30" y="168" fill="url(#rang)" transform="translate(16 0)"/>
+        <rect width="700" height="30" y="192" fill="url(#rang)"/>
+        <circle cx="420" cy="160" r="7" fill="#F2B544" opacity=".85"/><circle cx="432" cy="168" r="4" fill="#F2B544" opacity=".7"/>
+        <rect x="-10" y="218" width="720" height="12" rx="6" fill="#9aa3a8"/>
+      </g>
+    </svg>
+    <div class="t">
+      <h3>Votre toit,<br>de la gouttière<br>au <em>faîtage</em>.</h3>
+      <p class="sous">Couverture, zinguerie, façades et peinture à Rennes. Un seul artisan, du haut de la maison jusqu'au pied des murs.</p>
+      <span class="btn">Demander un devis</span>
+    </div>
+    <span class="ill">Aperçu dessiné</span>
+  </div>
+  <div class="info">
+    <h2>1. Ardoise et balise</h2>
+    <p>Clair, net, moderne : le blanc du ciel breton, le gris bleu de l'ardoise de Rennes et un orange de chantier pour l'action. Un jeune artisan sérieux, pas une grosse entreprise.</p>
+    <div><div class="lab">Palette (contraste du bouton : 4,9:1, texte foncé)</div>
+      <div class="pal">
+        <div class="sw" style="background:#F4F3EF"><b>Ciel</b>#F4F3EF · fond</div>
+        <div class="sw" style="background:#1F2830;color:#F4F3EF"><b>Ardoise</b>#1F2830 · 2e fond</div>
+        <div class="sw" style="background:#F26B30;color:#1F2830"><b>Balise</b>#F26B30 · boutons</div>
+        <div class="sw" style="background:#B8441A;color:#fff"><b>Balise foncée</b>#B8441A · mot du titre</div>
+      </div></div>
+    <div class="typo"><div class="lab">Typographies</div>
+      <span style="font:800 24px/1.1 Archivo;font-variation-settings:'wdth' 112">Archivo élargie, titres</span>
+      <span>Instrument Sans, texte courant 17 px</span></div>
+    <div><div class="lab">L'idée qui relie, sans envahir</div>
+      <p>La pose d'une toiture : de bas en haut, rang par rang, chaque ardoise couvre la précédente.</p></div>
+    <div><div class="lab">Animations principales</div>
+      <ul>
+        <li>Intro (2 s) : à 0,5 s le premier rang d'ardoises glisse en bas de l'écran, à 1 s trois rangs montent en se recouvrant, à 1,6 s le dernier rang forme le faîtage et le titre s'y pose, à 2 s la photo d'ouverture se découvre dessous.</li>
+        <li>Voile entre les pages : des rangs d'ardoises qui couvrent puis découvrent l'écran.</li>
+        <li>Façades : un coup de rouleau qui révèle la photo au défilement ; gouttière qui se trace d'une section à l'autre ; chiffres et étapes qui se posent.</li>
+      </ul></div>
+    <p class="fav">La plus proche par le niveau : Fit-Tri (sobre, un seul système, outils utiles) et Agence AE (grandes photos de maisons).</p>
+  </div>
+</section>
+
+<section class="dir d2">
+  <div class="hero">
+    <svg class="fond" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><linearGradient id="ciel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3d4f"/><stop offset=".6" stop-color="#3d5468"/><stop offset="1" stop-color="#6f8a9a"/></linearGradient>
+      <linearGradient id="zinc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d1d4"/><stop offset=".5" stop-color="#8e9aa0"/><stop offset="1" stop-color="#5d686e"/></linearGradient></defs>
+      <rect width="600" height="420" fill="url(#ciel)"/>
+      <path d="M-10 92 H430 Q452 92 452 114 V440" fill="none" stroke="url(#zinc)" stroke-width="22" stroke-linecap="round"/>
+      <path d="M-10 86 H430" stroke="#e3e8ea" stroke-width="2" opacity=".7"/>
+      <circle cx="452" cy="250" r="6" fill="#8FC7B8"/><circle cx="452" cy="276" r="3" fill="#8FC7B8" opacity=".6"/>
+    </svg>
+    <div class="t">
+      <h3>Après la pluie,<br>une maison <em>au sec</em>.</h3>
+      <p class="sous">Toiture, gouttières, façades : on remet la maison en état, et on l'entretient pour qu'elle le reste.</p>
+      <span class="btn">Demander un devis</span>
+    </div>
+    <span class="ill">Aperçu dessiné</span>
+  </div>
+  <div class="info">
+    <h2>2. Chaux et zinc</h2>
+    <p>Plus doux et plus éditorial : blanc de chaux, bleu d'ardoise mouillée, vert-de-gris du zinc. Un grand titre à empattements, des photos lumineuses d'après la pluie.</p>
+    <div><div class="lab">Palette (contraste du bouton : 5,6:1, texte blanc)</div>
+      <div class="pal">
+        <div class="sw" style="background:#F6F4EF"><b>Chaux</b>#F6F4EF · fond</div>
+        <div class="sw" style="background:#33475B;color:#F6F4EF"><b>Ardoise mouillée</b>#33475B · 2e fond</div>
+        <div class="sw" style="background:#2A7365;color:#fff"><b>Zinc</b>#2A7365 · boutons</div>
+        <div class="sw" style="background:#8FC7B8;color:#1d2b30"><b>Vert-de-gris</b>#8FC7B8 · mot sur fond foncé</div>
+      </div></div>
+    <div class="typo"><div class="lab">Typographies</div>
+      <span style="font:400 26px/1.1 Gloock">Gloock, titres</span>
+      <span style="font-family:Manrope">Manrope, texte courant 17 px</span></div>
+    <div><div class="lab">L'idée qui relie, sans envahir</div>
+      <p>La gouttière : un filet de zinc court discrètement d'une section à l'autre, et une goutte y glisse au défilement.</p></div>
+    <div><div class="lab">Animations principales</div>
+      <ul>
+        <li>Intro (2 s) : à 0,5 s le ciel est gris, à 1 s une gouttière se trace en travers de l'écran, à 1,5 s une goutte la parcourt et tombe sur le titre, à 2 s le ciel s'éclaircit sur la photo.</li>
+        <li>Voile : une nappe de bleu ardoise qui descend comme une averse, puis remonte.</li>
+        <li>Ciel de fond qui s'éclaircit au fil des sections ; photos qui s'ouvrent en fondu de pluie ; cartes de services qui se posent en cascade.</li>
+      </ul></div>
+    <p class="fav">La plus proche par le niveau : Les Plus Hautes Eaux (eau, lumière) et Tiki Cassis (serif, photos du pays).</p>
+  </div>
+</section>
+
+<div class="client">AM 64 / ERG 64 · Escoubès (64) · maçonnerie, gros œuvre, second œuvre, réseaux, toiture · à confirmer</div>
+
+<section class="dir d3">
+  <div class="hero">
+    <svg class="fond" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><radialGradient id="g" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e9e5dd"/><stop offset="1" stop-color="#b9b2a6"/></radialGradient></defs>
+      <g transform="translate(300 0)">
+        <rect width="320" height="420" fill="#d8d2c7"/>
+        <g fill="url(#g)" stroke="#a79f92" stroke-width="1.5">
+          <ellipse cx="40" cy="30" rx="34" ry="18" transform="rotate(-20 40 30)"/><ellipse cx="120" cy="26" rx="38" ry="17" transform="rotate(18 120 26)"/><ellipse cx="205" cy="34" rx="36" ry="16" transform="rotate(-18 205 34)"/><ellipse cx="282" cy="28" rx="34" ry="18" transform="rotate(20 282 28)"/>
+          <ellipse cx="80" cy="82" rx="36" ry="17" transform="rotate(22 80 82)"/><ellipse cx="165" cy="80" rx="38" ry="18" transform="rotate(-20 165 80)"/><ellipse cx="248" cy="84" rx="35" ry="17" transform="rotate(18 248 84)"/>
+          <ellipse cx="38" cy="134" rx="35" ry="17" transform="rotate(-18 38 134)"/><ellipse cx="122" cy="132" rx="37" ry="18" transform="rotate(20 122 132)"/><ellipse cx="206" cy="136" rx="36" ry="17" transform="rotate(-22 206 136)"/><ellipse cx="288" cy="132" rx="34" ry="17" transform="rotate(18 288 132)"/>
+          <ellipse cx="80" cy="186" rx="36" ry="17" transform="rotate(-20 80 186)"/><ellipse cx="164" cy="184" rx="38" ry="18" transform="rotate(18 164 184)"/><ellipse cx="248" cy="188" rx="35" ry="17" transform="rotate(-18 248 188)"/>
+        </g>
+        <rect y="216" width="320" height="204" fill="#F7F5F0"/>
+        <rect x="70" y="250" width="70" height="110" fill="#8E2B22"/><rect x="180" y="250" width="70" height="110" fill="#8E2B22"/>
+        <rect x="140" y="250" width="40" height="110" fill="#e9e5dd"/>
+      </g>
+    </svg>
+    <div class="t" style="max-width:52%">
+      <h3>Du gros œuvre<br>aux <em>finitions</em></h3>
+      <p class="sous">Maçonnerie, plâtrerie, carrelage, électricité, plomberie, toiture : un seul interlocuteur pour toute la maison.</p>
+      <span class="btn">Demander un devis</span>
+    </div>
+    <span class="ill">Aperçu dessiné</span>
+  </div>
+  <div class="info">
+    <h2>3. Galets et volets du Béarn</h2>
+    <p>Ancré dans le pays : le crépi blanc, le gris des galets du gave, le rouge sang-de-bœuf des volets béarnais. Des capitales serrées, franches, comme un panneau de chantier.</p>
+    <div><div class="lab">Palette (contraste du bouton : 8,3:1, texte blanc)</div>
+      <div class="pal">
+        <div class="sw" style="background:#F1EEE8"><b>Crépi</b>#F1EEE8 · fond</div>
+        <div class="sw" style="background:#2F3338;color:#F1EEE8"><b>Ardoise</b>#2F3338 · 2e fond</div>
+        <div class="sw" style="background:#8E2B22;color:#fff"><b>Volet</b>#8E2B22 · boutons, mot</div>
+        <div class="sw" style="background:#D9A441;color:#2F3338"><b>Ocre</b>#D9A441 · mot sur fond foncé</div>
+      </div></div>
+    <div class="typo"><div class="lab">Typographies</div>
+      <span style="font:900 28px/1 'Big Shoulders Display';text-transform:uppercase">Big Shoulders Display, titres</span>
+      <span style="font-family:'Public Sans'">Public Sans, texte courant 17 px</span></div>
+    <div><div class="lab">L'idée qui relie, sans envahir</div>
+      <p>La maison tous corps d'état en vue éclatée : fondations, murs, cloisons, réseaux, toit, chacun avec son métier.</p></div>
+    <div><div class="lab">Animations principales</div>
+      <ul>
+        <li>Intro (2 s) : un mur de galets se monte rang par rang, le titre se grave dessus, puis le mur s'ouvre sur la photo.</li>
+        <li>Section signature : la maison qui s'éclate en couches au défilement (module « vue éclatée » de la bibliothèque).</li>
+        <li>Voile en lames de volet béarnais ; métiers en cartes qui se retournent ; étapes d'un chantier tracées.</li>
+      </ul></div>
+    <p class="fav">La plus proche par le niveau : Agence AE (maison qui se construit) et Château Haut Piquat (matières du pays).</p>
+  </div>
+</section>
+
+<section class="plan">
+  <h2>Plan du site Marvin Habitat (même logique pour AM 64)</h2>
+  <div class="page"><b>Accueil <span class="tag">v1</span></b>Ouverture, trois métiers en grand, démoussage et entretien, façades, déroulé d'une intervention, zone autour de Rennes, appel au devis. 8 à 9 écrans.</div>
+  <div class="page"><b>Toiture et zinguerie <span class="tag">v1</span></b>Couverture, rénovation, réparation, entretien, nettoyage et démoussage, gouttières.</div>
+  <div class="page"><b>Façades et peinture <span class="tag">v1</span></b>Ravalement, peinture extérieure et intérieure, finitions.</div>
+  <div class="page"><b>Entretien et petits travaux <span class="tag">v1</span></b>Jardinage, nettoyage de bâtiments, homme toutes mains, enlèvement de ferraille et de palettes.</div>
+  <div class="page"><b>Devis et contact <span class="tag">v1</span></b>Demande en étapes (simulée), zone, coordonnées.</div>
+  <div class="page"><b>Page 404 <span class="tag">v1</span></b>Aux couleurs du site, titre du métier.</div>
+  <div class="page v2"><b>Réalisations <span class="tag g">v2</span></b>Seulement avec de vraies photos de chantiers.</div>
+  <div class="page v2"><b>À propos <span class="tag g">v2</span></b>Marvin, son parcours, ses garanties réelles.</div>
+</section>
+</main>
+</body>
+</html>
